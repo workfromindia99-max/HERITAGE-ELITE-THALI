@@ -22,6 +22,13 @@
     .section{padding:58px 20px;background:var(--cream);color:var(--ink)}.inner{width:min(960px,100%);margin:auto;text-align:center}.section h2{font-size:clamp(28px,4vw,42px);color:var(--wine);margin:0 0 12px}.section p{font:16px/1.8 Arial,sans-serif;max-width:760px;margin:0 auto}
     .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;text-align:left}.feature{padding:22px;border:1px solid #e1c68b;border-radius:16px;background:#fffdf7}.feature b{display:block;color:var(--wine);font-size:18px;margin-bottom:8px}.feature span{font:14px/1.6 Arial,sans-serif}
     footer{text-align:center;padding:25px 15px;color:#e8c77e;font:12px Arial,sans-serif;letter-spacing:.08em;background:#160608}
+
+    .food-float{display:flex;justify-content:center;gap:clamp(10px,3vw,28px);flex-wrap:wrap;margin:26px auto 0;max-width:760px}
+    .food-float span{display:grid;place-items:center;width:clamp(54px,9vw,82px);height:clamp(54px,9vw,82px);border:1px solid #d9a83d;border-radius:22px;background:linear-gradient(145deg,#fff4d6,#e9c477);font-family:Arial,sans-serif;font-size:clamp(29px,5vw,46px);box-shadow:0 7px 18px #0005;transform:rotate(var(--tilt,0deg));animation:gentle 4s ease-in-out infinite}
+    .food-float span:nth-child(even){--tilt:4deg;animation-delay:-1.5s}.food-float span:nth-child(odd){--tilt:-4deg}
+    @keyframes gentle{0%,100%{translate:0 0}50%{translate:0 -5px}}
+    .food-divider{display:flex;justify-content:center;gap:14px;align-items:center;color:#c28b27;font:28px Arial,sans-serif;margin:18px auto}
+    .food-divider:before,.food-divider:after{content:"";height:1px;width:70px;background:#d9a83d}
     @media(max-width:700px){.hero{grid-template-columns:1fr}.portrait{max-width:460px;margin:auto}.copy{text-align:center}.features{grid-template-columns:1fr}}
   </style>
 </head>
@@ -36,6 +43,8 @@
         <div class="rule"></div>
         <div class="eyebrow">Royal Taste • Premium Food</div>
       </header>
+
+      <div class="food-float" aria-label="Indian food illustrations"><span title="Samosa">🥟</span><span title="Thali">🍛</span><span title="Naan">🫓</span><span title="Lassi">🥛</span><span title="Sweets">🍮</span></div>
       <section class="hero" aria-label="Brand profile">
         <div class="portrait">
           <img src="assets/heritage-elite-profile.jpg" alt="Heritage Elite Thali royal chef and brand profile artwork">
@@ -48,6 +57,9 @@
           <span class="pill">Cloud Kitchen</span>
         </div>
       </section>
+
+      <div class="food-divider" aria-hidden="true">✦ ❖ ✦</div>
+      <div class="food-float" aria-label="More Indian food illustrations"><span title="Rice">🍚</span><span title="Curry">🥘</span><span title="Salad">🥗</span><span title="Tea">☕</span><span title="Dessert">🍨</span></div>
     </div>
   </main>
   <section class="section">
