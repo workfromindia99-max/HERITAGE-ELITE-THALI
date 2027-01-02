@@ -1,78 +1,1246 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#071b3d">
-  <meta name="description" content="Heritage Elite Thali Cloud Kitchen — Royal Taste • Premium Food. Indian tradition served with care.">
-  <title>Heritage Elite Thali | Cloud Kitchen</title>
-  <style>
-    :root{--wine:#082451;--wine2:#04132d;--gold:#e5bd62;--cream:#fff8e9;--ink:#10203b}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#030d20;color:var(--cream);font-family:Georgia,'Times New Roman',serif}
-    .top{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px;background:linear-gradient(rgba(2,10,27,.78),rgba(2,10,27,.91)),url('assets/heritage-elite-profile.jpg') center/cover fixed,radial-gradient(circle at 50% 5%,#174b85 0,#082451 48%,#020a19 100%)}
-    .shell{width:min(1120px,100%);border:2px solid var(--gold);border-radius:28px;padding:clamp(22px,5vw,58px);background:linear-gradient(145deg,rgba(11,48,94,.97),rgba(2,13,34,.98));box-shadow:0 24px 80px #000b, inset 0 0 0 7px #e5bd6222, inset 0 2px 18px #ffffff12}
-    .brand{text-align:center}.crown{font-size:34px;color:var(--gold)}.eyebrow{letter-spacing:.25em;text-transform:uppercase;color:#f2d48d;font:600 12px Arial,sans-serif}
-    h1{font-size:clamp(38px,7vw,76px);line-height:.98;margin:15px 0 8px;color:#f7d783;text-shadow:0 2px 0 #6e4b12,0 4px 0 #082451,0 9px 22px #000c}
-    .sub{font-size:clamp(18px,3vw,27px);font-style:italic;color:#fff2ce}.rule{height:2px;width:110px;background:var(--gold);margin:25px auto}
-    .hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:34px}
-    .portrait{border:5px solid var(--gold);border-radius:24px;overflow:hidden;background:#071b3d;box-shadow:0 12px 35px #000a,0 0 0 3px #e5bd6233,inset 0 0 24px #000}
-    .portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
-    .copy h2{font-size:clamp(27px,4vw,42px);color:#f4d27d;margin:0 0 14px}.copy p{font:17px/1.75 Arial,sans-serif;color:#f8e9d1;margin:0 0 18px}
-    .pill{display:inline-block;border:1px solid var(--gold);border-radius:999px;padding:11px 17px;color:#ffe7a8;font:600 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:5px 6px 0 0}
-    .section{padding:58px 20px;background:linear-gradient(rgba(4,18,43,.94),rgba(4,18,43,.97)),url('assets/heritage-elite-profile.jpg') center/cover fixed;color:var(--cream);border-top:1px solid #e5bd62}.inner{width:min(960px,100%);margin:auto;text-align:center}.section h2{font-size:clamp(28px,4vw,42px);color:#f3d487;margin:0 0 12px;text-shadow:0 3px 0 #06152d,0 7px 18px #000}.section p{font:16px/1.8 Arial,sans-serif;max-width:760px;margin:0 auto}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;text-align:left}.feature{padding:22px;border:1px solid #d9b65e;border-radius:16px;background:linear-gradient(145deg,#10386a,#061a3b);box-shadow:0 10px 25px #0005,inset 0 1px 0 #ffffff20}.feature b{display:block;color:#f3d487;font-size:18px;margin-bottom:8px;text-shadow:0 2px 0 #06152d}.feature span{font:14px/1.6 Arial,sans-serif;color:#f8eed7}
-    footer{text-align:center;padding:25px 15px;color:#e8c77e;font:12px Arial,sans-serif;letter-spacing:.08em;background:#020a19;border-top:1px solid #b88b35}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff8e8">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/svg+xml" href="./heritage-elite-profile.svg?v=3"><link rel="apple-touch-icon" href="./heritage-elite-profile.svg?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HERITAGE ELITE THALI">
+<meta name="mobile-web-app-capable" content="yes"><title>HERITAGE ELITE THALI | Cloud Kitchen</title>
+<style>
+:root{--red:#b85f45;--red2:#cf795b;--green:#71866f;--green2:#84977d;--cream:#f7f4ed;--ink:#293744;--muted:#71808a;--gold:#c9a96e;--line:#e8e1d6;--shadow:0 14px 34px rgba(35,49,60,.09)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f4ed;color:var(--ink);line-height:1.65}
+header{background:rgba(250,249,246,.97);backdrop-filter:blur(12px);position:sticky;top:0;z-index:20;padding:12px clamp(14px,4vw,54px);box-shadow:0 5px 24px rgba(35,49,60,.07);border-bottom:1px solid #e8e1d6;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:13px;text-align:left;padding:11px 18px;border:1px solid #e5ded2;border-radius:18px;background:#fffefa;box-shadow:0 8px 24px rgba(35,49,60,.07);min-width:260px}
+.brand-logo{display:block;width:78px;height:62px;object-fit:contain;margin:0 auto 5px}
+.brand-emblem{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 auto 4px;color:#bd2435}.brand-emblem svg{width:39px;height:39px;filter:drop-shadow(0 3px 2px #6a182333)}.brand-main{display:block;font-family:Georgia,serif;font-size:clamp(27px,5vw,39px);line-height:1.02;font-weight:1000;letter-spacing:1.6px;color:#b85f45;-webkit-text-fill-color:#b85f45;text-shadow:0 1px 0 #fff,0 2px 0 #ffd2b9,0 5px 10px #c95c3b20}
+.brand-cloud{display:block;margin-top:6px;font-family:Georgia,serif;font-size:clamp(17px,3.5vw,24px);line-height:1.05;font-weight:1000;letter-spacing:2px;color:#71866f;-webkit-text-fill-color:#71866f;text-shadow:0 1px 0 #fff,0 2px 6px #29965320}
+.brand small{display:inline-block;margin-top:10px;padding:5px 14px;border-radius:30px;background:#f5e4c6;color:#59391d;text-align:center;font-size:clamp(14px,2.5vw,17px);font-weight:800;letter-spacing:.3px}
+.brand small{display:block;width:max-content;max-width:100%;margin-top:7px;padding:4px 10px;background:#f4eee4;border:1px solid #e9dfd0;color:#936b43;letter-spacing:1px;font-size:11px}.brand small:before,.brand small:after{content:none}.tag-home{color:#d94343}.tag-taste{color:#299653}.tag-fresh{color:#c9a96e}.tag-dot{color:#e0a91c}.brand-crest{display:grid;place-items:center;flex:0 0 62px;width:62px;height:62px;margin:0;border:1px solid #eadcc7;border-radius:19px;background:linear-gradient(145deg,#fff9ed,#f1e5d2);box-shadow:inset 0 1px 0 #fff,0 5px 12px #59432a12}.brand-crest svg{display:block;width:53px;height:53px}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+nav a{color:#3c3028;text-decoration:none;font-weight:800;font-size:14px;padding:9px 13px;border-radius:30px;transition:.2s}
+nav a:hover{background:#fff0e7;color:#d94343}
+.hero{position:relative;overflow:hidden;text-align:center;padding:clamp(12px,2.2vw,22px) 18px;background:radial-gradient(circle at 12% 18%,#eadcc9 0 9%,transparent 30%),radial-gradient(circle at 88% 82%,#dce5dc 0 12%,transparent 34%),linear-gradient(125deg,#f3e9df 0%,#faf8f2 52%,#e8eee7 100%);border-bottom:3px solid #c9a96e}
+.hero:before,.hero:after{content:none!important;display:none!important}
+.hero h1{position:relative;font-family:Georgia,serif;font-size:clamp(36px,7vw,64px);line-height:1.12;color:#293744;margin:0 auto 14px;text-shadow:0 2px 0 #fff}
+.hero p{position:relative;color:#65737c;font-size:clamp(16px,2.4vw,20px);font-weight:600;margin:8px auto;max-width:700px}
+.hero .btn{position:relative;margin-top:20px}
+.hero-layout{position:relative;z-index:1;max-width:1120px;margin:auto}.hero-copy{min-width:0}.quick-rating-inline{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:10px;margin:18px auto 0;padding:16px 18px;width:min(100%,620px);max-width:100%;background:rgba(255,255,255,.94);border:1px solid #e3d4bd;border-radius:22px;box-shadow:0 8px 20px rgba(35,49,60,.09)}.quick-rating-inline span{font-size:14px;font-weight:800;color:#536d5c}.quick-stars{display:flex;justify-content:center;gap:4px;margin:0}.quick-stars button{border:1px solid #e5d5b5;border-radius:10px;background:#fffaf0;color:#d6a33b;font-size:clamp(18px,3.5vw,24px);font-weight:800;line-height:1;padding:9px 10px;cursor:pointer;min-width:48px;min-height:48px}.rating-details label{display:block;text-align:left;margin:10px 0 5px;font-weight:800;color:#49382d}.rating-details input,.rating-details textarea{width:100%;padding:12px;border:1px solid #dfcdbb;border-radius:10px;font-size:16px;background:#fffdf9;color:#293744}.quick-stars button:hover,.quick-stars button.selected{color:#b77912;background:#fff0c9;border-color:#d6a33b;transform:scale(1.08)}.quick-rating-inline p strong{color:#1a73e8}#googleReviewContinue{display:inline-block;align-self:center;width:min(100%,440px);margin:8px auto 14px;padding:19px 28px;font-size:20px;font-weight:900;text-align:center;background:linear-gradient(135deg,#1a73e8,#1558b0);color:#fff;border-radius:18px;box-shadow:0 8px 20px #1a73e855}#googleReviewContinue[hidden]{display:none!important}@media(max-width:700px){.hero-copy h1{font-size:clamp(34px,8vw,48px)}.quick-rating-inline{gap:7px;padding:8px 13px}.quick-rating-inline span{font-size:12px}}
+section{padding:clamp(36px,6vw,68px) 16px;text-align:center}
+section h2{font-family:Georgia,serif;color:#293744;font-size:clamp(27px,4vw,36px);line-height:1.2;margin:0 0 10px}
+.sub{color:var(--muted);max-width:760px;margin:8px auto}
+#menuDate{display:inline-block;background:#fff;border:1px solid var(--line);padding:7px 18px;border-radius:30px;color:#299653;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;max-width:1120px;margin:28px auto 0;align-items:stretch}
+.card{position:relative;overflow:hidden;background:#fffefa;border:1px solid #e8e1d6;border-radius:22px;padding:20px 18px;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(145,105,45,.13)}
+.card img{width:100%;height:165px;object-fit:contain;border-radius:15px;background:#f2f0e9;padding:8px}
+.card h3{font-family:Georgia,serif;font-size:22px;line-height:1.25;color:#293744;margin:13px 0 7px}
+.card p{color:var(--muted);margin:7px 0}
+.thali-card{grid-column:span 1;width:100%;justify-self:stretch;border:2px solid #e4c47f!important;background:linear-gradient(180deg,#fffdf7,#fff 70%)}
+.thali-card img{height:205px;background:linear-gradient(135deg,#fff2d9,#f5f8e9)}
+.price{font-size:30px;font-weight:900;color:#b85f45;margin:9px 0}
+.btn{display:inline-block;background:linear-gradient(135deg,#71866f,#536d5c);color:white;border:0;border-radius:30px;padding:12px 20px;font-weight:800;text-decoration:none;cursor:pointer;font-size:15px;margin:7px 4px;box-shadow:0 6px 15px rgba(54,78,65,.16);transition:transform .18s,filter .18s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.hero .btn:first-of-type{background:linear-gradient(135deg,#c9a96e,#b88c52);color:#fff;box-shadow:0 7px 18px #d6a62b25}
+.light{background:#f1eee7}
+#meals,#tiffin{background:#f7f4ed}
+#order{background:#e9eee8}
+.order-area{background:#fff;max-width:590px;margin:24px auto 0;padding:clamp(20px,4vw,34px);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);text-align:left}
+label{display:block;font-weight:800;color:#49382d;margin:13px 0 6px}
+input,select,textarea{width:100%;padding:14px 15px;border:1px solid #dfcdbb;border-radius:12px;font-size:16px;background:#fffdf9;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--green2);box-shadow:0 0 0 3px #218b551c}
+textarea{min-height:82px;resize:vertical}
+.total{background:#f1eee7;padding:15px;border:1px solid #f0dfca;border-radius:13px;margin-top:18px;text-align:center;font-size:22px;font-weight:900;color:var(--red)}
+.submit{width:100%;padding:16px;font-size:17px;margin:17px 0 4px}
+.submit:disabled{opacity:.65;cursor:wait}
+.status{font-size:13px;text-align:center;margin-top:10px;color:#65554b}
+#contact{background:#e9eee8}
+#contact p{font-weight:600;color:#55463b}
+#reviews{background:linear-gradient(135deg,#fffaf0,#f1eee7)}
+.review-box{max-width:590px;margin:24px auto 0;padding:26px;background:#fffefa;border:1px solid #e8dfcf;border-radius:22px;box-shadow:var(--shadow);text-align:left}
+.review-box p{text-align:center;color:var(--muted)}
+.star-picker{display:flex;flex-direction:row-reverse;justify-content:center;gap:8px;margin:18px 0}
+.star-picker label{margin:0;cursor:pointer;font-size:clamp(35px,8vw,44px);color:#d8d0c4;line-height:1}
+.star-picker input{position:absolute;opacity:0;width:1px;height:1px}
+.star-picker label:has(input:checked),.star-picker label:has(input:checked)~label{color:#d6a33b}
+.star-picker label:has(input:focus-visible){outline:2px solid #71866f;border-radius:8px}
+#ratingStatus{text-align:center;font-size:13px;color:#536d5c;min-height:20px}
+footer{background:linear-gradient(135deg,#142238 0%,#203653 55%,#142238 100%);color:#f7f0e4;padding:38px 18px;text-align:center;border-top:4px solid #d8b36a;box-shadow:0 -8px 28px rgba(20,34,56,.12)}
+footer h3{font-family:Georgia,serif;font-size:clamp(25px,5vw,34px);margin:0 0 10px;color:#e8c77f!important;letter-spacing:1.2px;text-shadow:0 2px 10px #0005}
+footer p{margin:7px;color:#f1eadc}
+footer a{color:#f0cd82!important;text-decoration:none!important;font-weight:800;border-bottom:1px solid #f0cd8270}
+footer a:hover{color:#fff!important;border-bottom-color:#fff}
+@media(min-width:850px){.thali-card{grid-column:span 1}.cards:has(.thali-card){grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}}
+@media(max-width:700px){header{justify-content:center;padding:10px 12px;gap:10px}.brand{min-width:min(250px,100%);padding:9px 13px;gap:10px}.brand-crest{flex-basis:54px;width:54px;height:54px;border-radius:16px}.brand-crest svg{width:47px;height:47px}.brand-main{font-size:clamp(23px,5vw,31px)}.brand-cloud{font-size:16px;letter-spacing:1.5px}.brand small{font-size:10px;padding:3px 8px}.brand small:last-child{font-size:10px!important} .brand-logo{width:65px;height:52px}nav{gap:4px}nav a{font-size:12px;padding:7px 9px}.hero{padding:8px 14px}.cards{gap:14px}.card{padding:16px 13px}.card img{height:145px}.thali-card img{height:180px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.quick-rating-inline{gap:3px;margin:6px auto 0;padding:7px 9px;width:min(100%,400px);border-radius:12px;box-shadow:0 3px 10px rgba(35,49,60,.07)}.quick-rating-inline span{font-size:11px;line-height:1.15}.quick-stars{gap:3px}.quick-stars button{font-size:14px;min-width:32px;min-height:30px;padding:4px 6px;border-radius:7px}.rating-details label{margin:3px 0 2px;font-size:11px}.rating-details input,.rating-details textarea{padding:5px 8px;border-radius:7px;font-size:13px}.rating-details input{height:32px}.rating-details textarea{min-height:42px;height:42px;resize:vertical}#googleReviewContinue{display:block;align-self:center;width:min(100%,280px);margin:4px auto 1px;padding:8px 12px;font-size:14px;border-radius:9px}.quick-rating-inline p{font-size:10px!important;line-height:1.15;margin:2px auto 1px!important}
+/* HERITAGE ELITE THALI — premium royal colour refresh */
+:root{--red:#a96c24;--red2:#c28a35;--green:#14533f;--green2:#1c7052;--cream:#fbf5e8;--ink:#17352d;--muted:#64766d;--gold:#d6ad55;--line:#eadbbd;--shadow:0 14px 34px rgba(24,58,44,.12)}
+body{background:linear-gradient(135deg,#fbf5e8 0%,#f2ead8 48%,#e7f0e8 100%);color:#17352d}
+header{background:linear-gradient(110deg,rgba(12,57,43,.98),rgba(24,83,62,.97));border-bottom:3px solid #d6ad55;box-shadow:0 8px 28px rgba(9,43,32,.2)}
+.brand{background:linear-gradient(145deg,#fffaf0,#f2e5c9);border:1px solid #d6ad55;box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.brand-main{color:#9c3e2e;-webkit-text-fill-color:#9c3e2e;text-shadow:0 1px 0 #fff,0 3px 0 #f3d8a5,0 6px 12px #75401b25}
+.brand-cloud{color:#14533f;-webkit-text-fill-color:#14533f}
+nav a{color:#fff8e9}
+nav a:hover{background:#f3dfb3;color:#174b38}
+.hero{background:radial-gradient(circle at 12% 18%,#e7c987 0 9%,transparent 30%),radial-gradient(circle at 88% 82%,#c7ddca 0 12%,transparent 34%),linear-gradient(125deg,#f2dfb8 0%,#fffaf0 50%,#dceade 100%);border-bottom:4px solid #c89b42}
+.hero h1,section h2{color:#174b38}
+.hero p{color:#52685d}
+.card,.order-area,.review-box{background:linear-gradient(155deg,#fffefa,#f8f0df);border-color:#e4d1a8;box-shadow:0 14px 32px rgba(35,72,52,.1)}
+.card h3{color:#174b38}
+.card img{background:linear-gradient(135deg,#f8edda,#e8f0e6)}
+.thali-card{background:linear-gradient(180deg,#fff8e7,#fffefa 72%)}
+.btn{background:linear-gradient(135deg,#176044,#0e4936);box-shadow:0 7px 17px rgba(18,76,54,.2)}
+.hero .btn:first-of-type{background:linear-gradient(135deg,#d5ad58,#a87528);color:#fff}
+.price,.total{color:#a45d20}
+.light,#meals,#tiffin{background:linear-gradient(135deg,#f7efdf,#eaf1e8)}
+#order,#contact{background:linear-gradient(135deg,#dce9dd,#f5ead2)}
+#reviews{background:linear-gradient(135deg,#fff8e9,#e6efe5)}
+input,select,textarea{background:#fffdf7;border-color:#dfcfad;color:#17352d}
+input:focus,select:focus,textarea:focus{border-color:#1c7052;box-shadow:0 0 0 3px #1c705222}
+#menuDate{background:#fff9e9;border-color:#ddc48b;color:#176044}
+footer{background:linear-gradient(135deg,#092f25,#14533f 55%,#092f25);border-top:4px solid #d6ad55}
+@media(max-width:700px){header{background:linear-gradient(110deg,#0c392b,#18533e)}nav a{background:#ffffff12}.brand{background:linear-gradient(145deg,#fffaf0,#f2e5c9)}}
+.royal-ticker{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,#092f25,#176044,#092f25);border-bottom:3px solid #d6ad55;color:#fff5dc;padding:11px 0;box-shadow:0 5px 16px #123b2b22}
+.royal-ticker-track{display:inline-block;min-width:100%;padding-left:100%;animation:rajwadaTicker 27s linear infinite;font-size:14px;font-weight:900;letter-spacing:1.1px}
+.royal-ticker-track span{display:inline-block;padding:0 22px}
+.royal-ticker .gold{color:#f1cf7b}
+@keyframes rajwadaTicker{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.royal-ticker-track{animation:none;padding-left:0;white-space:normal;text-align:center}}
 
-    .food-float{display:flex;justify-content:center;gap:clamp(10px,3vw,28px);flex-wrap:wrap;margin:26px auto 0;max-width:760px}
-    .food-float span{display:grid;place-items:center;width:clamp(54px,9vw,82px);height:clamp(54px,9vw,82px);border:1px solid #d9a83d;border-radius:22px;background:linear-gradient(145deg,#fff4d6,#e9c477);font-family:Arial,sans-serif;font-size:clamp(29px,5vw,46px);box-shadow:0 7px 18px #0005;transform:rotate(var(--tilt,0deg));animation:gentle 4s ease-in-out infinite}
-    .food-float span:nth-child(even){--tilt:4deg;animation-delay:-1.5s}.food-float span:nth-child(odd){--tilt:-4deg}
-    @keyframes gentle{0%,100%{translate:0 0}50%{translate:0 -5px}}
-    .food-divider{display:flex;justify-content:center;gap:14px;align-items:center;color:#c28b27;font:28px Arial,sans-serif;margin:18px auto}
-    .food-divider:before,.food-divider:after{content:"";height:1px;width:70px;background:#d9a83d}
-    @media(max-width:700px){.hero{grid-template-columns:1fr}.portrait{max-width:460px;margin:auto}.copy{text-align:center}.features{grid-template-columns:1fr}}
-  </style>
-</head>
-<body>
-  <main class="top">
-    <div class="shell">
-      <header class="brand">
-        <div class="crown">♛</div>
-        <div class="eyebrow">A Royal Indian Food Experience</div>
-        <h1>HERITAGE ELITE<br>THALI</h1>
-        <div class="sub">Cloud Kitchen</div>
-        <div class="rule"></div>
-        <div class="eyebrow">Royal Taste • Premium Food</div>
-      </header>
+/* 2026 INTERNATIONAL LUXURY PALETTE — visual-only refresh */
+:root{
+ --red:#9b3f36;--red2:#b85b49;--green:#123f35;--green2:#1b604d;
+ --cream:#fbf7ee;--ink:#172f3b;--muted:#596d75;--gold:#c7a052;
+ --line:#e6d9c2;--shadow:0 16px 38px rgba(20,47,58,.11);
+}
+html{background:#f6f1e6}
+body{
+ background:
+  radial-gradient(ellipse at 8% 8%,rgba(222,190,126,.20),transparent 34%),
+  radial-gradient(ellipse at 92% 42%,rgba(110,158,133,.14),transparent 38%),
+  linear-gradient(145deg,#fbf7ee 0%,#f3efe4 48%,#e9f0e9 100%);
+ color:#203642;
+}
+header{background:linear-gradient(110deg,#102f38 0%,#164b40 58%,#123c35 100%);border-bottom:3px solid #d2ad62}
+nav a{color:#fff8e9;text-shadow:0 1px 2px #001a1680}
+nav a:hover,nav a:focus-visible{background:linear-gradient(135deg,#f5e4bd,#dfc17d);color:#173d35}
+.royal-ticker{background:linear-gradient(90deg,#102f38,#1a5948 50%,#102f38);border-bottom-color:#d7b66e}
+.hero{background:
+ radial-gradient(circle at 12% 18%,rgba(217,181,111,.42) 0 8%,transparent 30%),
+ radial-gradient(circle at 88% 82%,rgba(119,166,137,.30) 0 12%,transparent 34%),
+ linear-gradient(125deg,#e8dfc9 0%,#fffaf0 48%,#dce9df 100%);
+ border-bottom:4px solid #c7a052}
+.hero h1{color:#153d39;text-shadow:0 2px 0 #fff,0 8px 24px #173f3520}
+.hero p{color:#435e64}
+section{color:#203642}
+section h2{color:#173e3a;text-shadow:0 1px 0 #fff}
+.sub,.card p,.review-box p{color:#5b6d72}
+#todayMenu,.light,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,rgba(255,251,241,.96),rgba(235,242,233,.96));
+}
+#meals,#location{background:linear-gradient(135deg,#e9f0e8,#f8f1e4)}
+#tiffin,#reviews{background:linear-gradient(135deg,#f8f0df,#e7efe8)}
+#order,#contact{background:linear-gradient(135deg,#dfece4,#f3e8d2)}
+.card,.order-area,.review-box{
+ background:linear-gradient(155deg,#fffefa 0%,#f8f1e3 100%);
+ border:1px solid #e2d1ad;box-shadow:0 14px 34px rgba(25,61,53,.10)
+}
+.card:hover{box-shadow:0 18px 38px rgba(25,61,53,.16)}
+.card h3{color:#173e3a}
+.card img{background:linear-gradient(135deg,#f6ecd8,#e5eee5)}
+.price,.total{color:#a34c32}
+.btn{background:linear-gradient(135deg,#1d654f,#123f35);color:#fffdf5;box-shadow:0 7px 18px rgba(18,63,53,.22)}
+.btn:hover{filter:brightness(1.12)}
+.hero .btn:first-of-type{background:linear-gradient(135deg,#d7b66e,#a77a35);color:#fff}
+label{color:#25443f}
+input,select,textarea{background:#fffdf7;color:#203642;border-color:#d9c9a8}
+input::placeholder,textarea::placeholder{color:#879397}
+input:focus,select:focus,textarea:focus{border-color:#28765a;box-shadow:0 0 0 3px #28765a20}
+#menuDate{background:#fff9e9;color:#176044;border-color:#d9bd7c}
+.quick-rating-inline{background:linear-gradient(135deg,#fffdf7,#f2ead8);border-color:#ddc894}
+.quick-rating-inline span{color:#315d4b}
+footer{background:linear-gradient(120deg,#102b35,#154c40 55%,#102b35);border-top:4px solid #d5b36b}
+footer h3{color:#f0d18a!important}
+footer p{color:#f7f0e4}
+footer a{color:#f2d28d!important}
+#googleReviewContinue{background:linear-gradient(135deg,#246bc0,#164b94)}
+@media(max-width:700px){
+ header{background:linear-gradient(110deg,#102f38,#164b40)}
+ nav a{background:#ffffff12}
+ .hero{background:linear-gradient(145deg,#eee2c7,#fffaf0 52%,#dce9df)}
+}
 
-      <div class="food-float" aria-label="Indian food illustrations"><span title="Samosa">🥟</span><span title="Thali">🍛</span><span title="Naan">🫓</span><span title="Lassi">🥛</span><span title="Sweets">🍮</span></div>
-      <section class="hero" aria-label="Brand profile">
-        <div class="portrait">
-          <img src="assets/heritage-elite-profile.jpg" alt="Heritage Elite Thali royal chef and brand profile artwork">
-        </div>
-        <div class="copy">
-          <h2>Tradition, served with distinction.</h2>
-          <p>Welcome to Heritage Elite Thali — a cloud kitchen inspired by the richness of Indian food traditions. Our brand celebrates comforting flavours, thoughtful preparation and the warmth of a memorable thali.</p>
-          <span class="pill">Indian Tradition</span>
-          <span class="pill">Premium Food</span>
-          <span class="pill">Cloud Kitchen</span>
-        </div>
-      </section>
 
-      <div class="food-divider" aria-hidden="true">✦ ❖ ✦</div>
-      <div class="food-float" aria-label="More Indian food illustrations"><span title="Rice">🍚</span><span title="Curry">🥘</span><span title="Salad">🥗</span><span title="Tea">☕</span><span title="Dessert">🍨</span></div>
-    </div>
-  </main>
-  <section class="section">
-    <div class="inner">
-      <h2>The Heritage Promise</h2>
-      <p>A graceful blend of classic Indian hospitality and a modern cloud-kitchen experience. Every detail of our identity reflects warmth, heritage and a love for good food.</p>
-      <div class="features">
-        <div class="feature"><b>Authentic spirit</b><span>Inspired by the timeless character of Indian cuisine and tradition.</span></div>
-        <div class="feature"><b>Premium presentation</b><span>A royal maroon-and-gold identity, crafted to feel elegant and welcoming.</span></div>
-        <div class="feature"><b>Made for today</b><span>A contemporary cloud-kitchen brand with heritage at its heart.</span></div>
-      </div>
-    </div>
-  </section>
-  <footer>HERITAGE ELITE THALI · CLOUD KITCHEN · ROYAL TASTE • PREMIUM FOOD</footer>
-</body>
-</html>
+/* Deeper royal contrast: darker page, jewel-tone menu cards, rich readable typography */
+body{
+ background:
+  radial-gradient(ellipse at 8% 8%,rgba(190,147,72,.16),transparent 34%),
+  radial-gradient(ellipse at 92% 48%,rgba(67,126,103,.20),transparent 38%),
+  linear-gradient(145deg,#d9e2dc 0%,#cbd8d1 48%,#e8ddc7 100%);
+ color:#183b3b;
+}
+section,#todayMenu,.light,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,#d4dfd8 0%,#e7e0d0 52%,#cbd9d1 100%);
+}
+section h2{color:#123c38;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.sub{color:#405c5b}
+.card{
+ background:linear-gradient(150deg,#173f3b 0%,#20584a 55%,#163b43 100%);
+ border:1px solid #c9a65e;
+ box-shadow:0 16px 34px rgba(14,48,43,.22);
+ color:#fff8e9;
+}
+.card h3{color:#f5d991;text-shadow:0 1px 5px rgba(0,0,0,.22)}
+.card p{color:#f0eee3}
+.card img{background:linear-gradient(135deg,#f7edda,#dce8dc);border:1px solid #d6bd83}
+.thali-card{
+ background:linear-gradient(150deg,#4b302b 0%,#713f34 55%,#3d3030 100%)!important;
+ border:2px solid #e0bd6e!important;
+}
+.thali-card h3{color:#ffe2a0}
+.price{
+ display:inline-block;
+ min-width:112px;
+ margin:10px auto 12px;
+ padding:7px 20px;
+ border-radius:14px;
+ background:linear-gradient(135deg,#f6df9e,#d6ad58);
+ border:1px solid #fff0c2;
+ color:#493018;
+ font-size:29px;
+ font-weight:950;
+ letter-spacing:.3px;
+ box-shadow:0 5px 14px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.65);
+}
+.total{
+ background:linear-gradient(135deg,#173f3b,#20584a);
+ border:1px solid #c9a65e;
+ color:#ffe3a1;
+}
+.btn{background:linear-gradient(135deg,#d9b765,#a9792e);color:#1c352f;border:1px solid #f5dfa0;font-weight:900}
+.btn:hover{filter:brightness(1.09);box-shadow:0 9px 20px rgba(0,0,0,.2)}
+.hero{background:
+ radial-gradient(circle at 12% 18%,rgba(205,163,82,.34) 0 8%,transparent 30%),
+ radial-gradient(circle at 88% 82%,rgba(88,145,113,.26) 0 12%,transparent 34%),
+ linear-gradient(125deg,#d9d1bd 0%,#f4efdf 48%,#c7d8cc 100%)}
+.hero h1{color:#123c38}
+.hero p{color:#385b58}
+.order-area,.review-box{
+ background:linear-gradient(145deg,#fffaf0,#e9eee5);
+ border:1px solid #c9a65e;
+ box-shadow:0 14px 30px rgba(18,54,48,.16);
+}
+label{color:#234d43}
+input,select,textarea{background:#fffdf6;color:#213b3a;border-color:#cdbb94}
+input::placeholder,textarea::placeholder{color:#71817a}
+#menuDate{background:#173f3b;color:#ffe3a1;border-color:#c9a65e}
+.quick-rating-inline{background:linear-gradient(135deg,#173f3b,#20584a);border-color:#c9a65e}
+.quick-rating-inline span{color:#fff0c9}
+.quick-rating-inline p{color:#f5eee0}
+.quick-stars button{background:#fff7e4;color:#a87526;border-color:#d6b96e}
+#contact p{color:#244d43}
+footer{background:linear-gradient(120deg,#091f2a,#123f38 55%,#091f2a)}
+@media(max-width:700px){
+ section,#todayMenu,.light,#meals,#tiffin,#order,#contact,#location,#reviews{
+  background:linear-gradient(145deg,#d5dfd8,#e8dfcc);
+ }
+ .card{background:linear-gradient(150deg,#173f3b,#20584a 60%,#163b43)}
+ .thali-card{background:linear-gradient(150deg,#4b302b,#713f34 55%,#3d3030)!important}
+}
+
+
+/* Clear Daily Meals language + stronger contrast across every lower card */
+#todayMenu,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,#bdcdc4 0%,#d1c8b3 52%,#b9cbc0 100%)!important;
+}
+#todayMenu .card p,#meals .card p,#tiffin .card p{
+ color:#fff9e9!important;
+ font-size:16px!important;
+ font-weight:700!important;
+ line-height:1.65!important;
+ text-shadow:0 1px 2px rgba(0,0,0,.38);
+ opacity:1!important;
+}
+#todayMenu .card h3,#meals .card h3,#tiffin .card h3{
+ color:#ffe3a0!important;
+ text-shadow:0 1px 3px rgba(0,0,0,.35);
+}
+#todayMenu .card,#meals .card,#tiffin .card{
+ background:linear-gradient(150deg,#103b38 0%,#174d43 58%,#163744 100%)!important;
+ border:1px solid #e1bd70!important;
+}
+#todayMenu .thali-card,#todayMenu .thali-card h3{
+ background:linear-gradient(150deg,#482923 0%,#68372f 58%,#3b2b2b 100%)!important;
+}
+#todayMenu .thali-card p{color:#fff5e5!important}
+#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,#bdcec4 0%,#d4c8ad 55%,#b9cbc0 100%)!important;
+}
+#order .order-area,#contact>div,#location .sub,#reviews .review-box{
+ border-color:#c5a35e;
+}
+
+
+/* Customer order form and contact message panel — premium matching finish */
+#order .order-area{
+ background:linear-gradient(145deg,#173f3b 0%,#20584a 58%,#163744 100%)!important;
+ border:2px solid #d6b467!important;
+ border-radius:26px!important;
+ padding:clamp(20px,4vw,34px)!important;
+ box-shadow:0 18px 38px rgba(8,38,34,.28),inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
+#order .order-area label,#contact label{
+ color:#ffe5a6!important;
+ font-weight:900!important;
+}
+#order .order-area input,#order .order-area select,#order .order-area textarea,
+#contact #contactMessage{
+ background:linear-gradient(135deg,#fffdf6,#f2e8d2)!important;
+ color:#203b36!important;
+ border:2px solid #d7b66e!important;
+ border-radius:14px!important;
+ box-shadow:inset 0 2px 5px rgba(49,38,19,.07),0 3px 9px rgba(0,0,0,.10)!important;
+ font-weight:600!important;
+}
+#order .order-area input::placeholder,#order .order-area textarea::placeholder,
+#contact #contactMessage::placeholder{color:#78847a!important;opacity:1}
+#order .order-area input:focus,#order .order-area select:focus,
+#order .order-area textarea:focus,#contact #contactMessage:focus{
+ outline:none!important;border-color:#f0cf7d!important;
+ box-shadow:0 0 0 4px rgba(230,190,100,.24)!important;
+}
+#order .total{
+ background:linear-gradient(135deg,#f4dda0,#d3aa55)!important;
+ color:#3e2b17!important;border:1px solid #fff0c3!important;
+ border-radius:15px!important;
+}
+#order .order-area .status{color:#fff0cb!important}
+#contact>div{
+ background:linear-gradient(145deg,#173f3b 0%,#20584a 58%,#163744 100%)!important;
+ border:2px solid #d6b467!important;border-radius:24px!important;
+ padding:22px!important;
+ box-shadow:0 16px 34px rgba(8,38,34,.24)!important;
+}
+#contact>div .btn{background:linear-gradient(135deg,#f2d58d,#c99a43)!important;color:#263b31!important}
+
+
+/* Royal Google Review card refresh */
+#reviews{
+ background:radial-gradient(circle at 15% 10%,#f7e7b7 0,transparent 34%),linear-gradient(135deg,#e8efe6 0%,#f8f0dc 48%,#e7ede4 100%)!important;
+ padding-top:48px!important;padding-bottom:52px!important;
+}
+#reviews h2{color:#173e32!important;text-shadow:0 2px 0 #fff8,0 5px 18px #173e3220!important}
+#reviews>.sub{color:#425b4c!important;font-weight:700!important}
+#reviews .review-box{
+ position:relative;overflow:hidden;max-width:640px!important;margin:25px auto 0!important;
+ padding:clamp(24px,5vw,38px)!important;text-align:center!important;
+ background:linear-gradient(145deg,#173e32 0%,#205644 55%,#102f29 100%)!important;
+ border:2px solid #d9b96e!important;border-radius:28px!important;
+ box-shadow:0 18px 42px rgba(15,47,39,.28),inset 0 1px 0 #fff4!important;
+}
+#reviews .review-box:before{
+ content:"♛";display:block;color:#f0d18a;font-size:35px;line-height:1;margin:0 auto 10px;
+ text-shadow:0 2px 12px #0005;
+}
+#reviews .review-box:after{
+ content:"★★★★★";display:block;color:#f4cc68;letter-spacing:8px;font-size:23px;margin-top:2px;
+}
+#reviews .review-box a#googleReviewContinue{
+ display:block!important;max-width:440px!important;margin:20px auto 15px!important;
+ padding:17px 22px!important;border:2px solid #f7df9e!important;border-radius:16px!important;
+ background:linear-gradient(135deg,#f8df9e 0%,#d7ad55 52%,#bd8e38 100%)!important;
+ color:#193c30!important;font-weight:900!important;letter-spacing:.35px;
+ box-shadow:0 8px 20px #071e1870,inset 0 1px 0 #fff9!important;
+ text-decoration:none!important;
+}
+#reviews .review-box a#googleReviewContinue:hover{filter:brightness(1.08);transform:translateY(-2px)}
+#reviews .review-box p{color:#fff5dc!important;font-weight:600!important;line-height:1.7!important;margin:12px auto 0!important;max-width:460px}
+
+
+/* Google Review button: clear Google blue */
+#reviews .review-box a#googleReviewContinue{
+ background:linear-gradient(135deg,#4285f4 0%,#1a73e8 55%,#1558b0 100%)!important;
+ color:#fff!important;border:2px solid #b9d3ff!important;
+ box-shadow:0 8px 22px rgba(26,115,232,.32),inset 0 1px 0 #ffffff55!important;
+}
+#reviews .review-box a#googleReviewContinue:hover{filter:brightness(1.08);transform:translateY(-2px)}
+/* Keep customer message form clearly visible */
+#contact>div{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ max-width:560px!important;margin:22px auto!important;padding:24px!important;
+ background:linear-gradient(145deg,#173e32,#205644 58%,#102f29)!important;
+ border:2px solid #d9b96e!important;border-radius:24px!important;
+ box-shadow:0 16px 34px rgba(8,38,34,.24)!important;
+}
+#contact>div label{display:block!important;color:#f5d991!important;font-weight:800!important;margin:0 0 10px!important}
+#contact>div textarea#contactMessage{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:100%!important;min-height:115px!important;padding:15px!important;
+ background:#fffaf0!important;color:#263b31!important;
+ border:2px solid #d9b96e!important;border-radius:14px!important;
+ font-size:16px!important;line-height:1.5!important;
+}
+#contact>div textarea#contactMessage::placeholder{color:#6d746b!important;opacity:1}
+#contact>div button{display:block!important;width:100%!important;margin-top:14px!important;
+ background:linear-gradient(135deg,#f2d58d,#c99a43)!important;color:#263b31!important;
+ border:1px solid #f7df9e!important;border-radius:14px!important;font-weight:900!important;
+}
+
+
+/* Footer contact details: high-contrast, easy-to-read text */
+footer{
+ background:linear-gradient(135deg,#0b211d 0%,#173d32 52%,#102a25 100%)!important;
+ color:#fff9e9!important;
+}
+footer p{
+ color:#fff9e9!important;font-size:15px!important;font-weight:700!important;
+ line-height:1.8!important;text-shadow:0 1px 2px #0005!important;
+}
+footer p a[href^="tel:"],footer p a[href^="mailto:"]{
+ color:#ffe09a!important;font-weight:900!important;
+ text-decoration:underline!important;text-decoration-color:#ffe09a!important;
+ text-underline-offset:3px!important;
+}
+
+
+/* International royal profile / brand box */
+header{gap:16px!important}
+header .brand{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ gap:20px!important;padding:15px 23px!important;min-width:0!important;
+ border:1px solid #d8b96f!important;border-radius:24px!important;
+ background:linear-gradient(135deg,#fffdf5 0%,#f5e9ce 48%,#fffaf0 100%)!important;
+ box-shadow:0 12px 30px rgba(18,53,43,.18),inset 0 1px 0 #fff!important;
+}
+header .brand-crest{
+ display:block!important;flex:0 0 116px!important;width:116px!important;height:116px!important;
+ margin:0!important;object-fit:cover!important;object-position:center!important;
+ border:3px solid #d4ad58!important;border-radius:22px!important;
+ background:#fff8e9!important;box-shadow:0 7px 18px rgba(42,35,20,.22)!important;
+}
+header .brand-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;text-align:left!important;min-width:0}
+header .brand-main{font-size:clamp(27px,3.1vw,39px)!important;line-height:1.02!important;color:#173e32!important;-webkit-text-fill-color:#173e32!important;text-shadow:0 2px 0 #fff,0 4px 10px #173e3220!important}
+header .brand-cloud{font-size:clamp(15px,2vw,21px)!important;color:#a4772e!important;-webkit-text-fill-color:#a4772e!important;letter-spacing:2px!important}
+header .brand-copy small{margin-left:0!important;text-align:left!important;color:#405b4c!important;background:transparent!important;border:0!important;padding:0!important}
+@media(max-width:700px){
+ header .brand{gap:13px!important;padding:11px 13px!important;border-radius:19px!important}
+ header .brand-crest{flex-basis:88px!important;width:88px!important;height:88px!important;border-radius:17px!important}
+ header .brand-main{font-size:clamp(23px,6vw,31px)!important;letter-spacing:1px!important}
+ header .brand-cloud{font-size:15px!important;letter-spacing:1.3px!important}
+ header .brand-copy small{font-size:10px!important}
+}
+
+
+/* Larger Maharani profile portrait with copy kept beside it */
+header .brand{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:24px!important;padding:18px 26px!important;
+}
+header .brand-crest{
+ flex:0 0 170px!important;width:170px!important;height:170px!important;
+ max-width:none!important;object-fit:cover!important;object-position:center!important;
+ border-width:4px!important;border-radius:26px!important;
+}
+header .brand-copy{flex:1 1 auto!important;min-width:0!important;align-items:flex-start!important;text-align:left!important}
+header .brand-main{font-size:clamp(29px,3.4vw,43px)!important}
+header .brand-cloud{font-size:clamp(16px,2.1vw,23px)!important}
+@media(max-width:700px){
+ header .brand{gap:14px!important;padding:12px 14px!important}
+ header .brand-crest{flex:0 0 128px!important;width:128px!important;height:128px!important;border-radius:20px!important}
+ header .brand-main{font-size:clamp(23px,6.4vw,32px)!important}
+ header .brand-cloud{font-size:15px!important}
+}
+
+
+/* HERITAGE ELITE THALI — international obsidian & champagne profile finish */
+header .brand{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  max-width:720px!important;
+  background:
+    radial-gradient(ellipse at 8% 0%,rgba(226,197,133,.20),transparent 42%),
+    linear-gradient(135deg,#111b2b 0%,#26354a 48%,#101a29 100%)!important;
+  border:1px solid #d8bb79!important;
+  border-radius:26px!important;
+  box-shadow:0 18px 42px rgba(5,15,27,.34),inset 0 1px 0 rgba(255,255,255,.18),inset 0 -2px 0 rgba(0,0,0,.28)!important;
+}
+header .brand:after{
+  content:"";position:absolute;inset:7px;border:1px solid rgba(239,213,157,.24);
+  border-radius:19px;pointer-events:none;z-index:-1;
+}
+header .brand-crest{
+  border:4px solid #d9bb78!important;border-radius:24px!important;
+  box-shadow:0 10px 24px rgba(0,0,0,.38),0 0 0 3px rgba(255,242,204,.13),inset 0 1px 0 #fff!important;
+}
+header .brand-main{
+  background:linear-gradient(180deg,#fff9e9 0%,#f1d99e 34%,#c89d50 68%,#fff0c9 100%)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.12),0 3px 0 #75582c,0 5px 0 #3b2c1b,0 9px 16px rgba(0,0,0,.5)!important;
+  letter-spacing:1.8px!important;
+}
+header .brand-cloud{
+  background:linear-gradient(180deg,#fff8df,#d9b66b 55%,#a77b37)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+  text-shadow:0 2px 0 rgba(0,0,0,.35),0 5px 12px rgba(0,0,0,.35)!important;
+  letter-spacing:2.4px!important;
+}
+header .brand-copy small{
+  color:#f5e7c5!important;font-weight:800!important;letter-spacing:1.15px!important;
+  text-shadow:0 2px 5px rgba(0,0,0,.4)!important;
+}
+@media(max-width:700px){
+  header .brand{width:100%!important;max-width:100%!important;padding:12px 14px!important;gap:14px!important;border-radius:21px!important}
+  header .brand:after{inset:5px;border-radius:16px}
+  header .brand-crest{flex-basis:128px!important;width:128px!important;height:128px!important;border-radius:19px!important}
+  header .brand-main{font-size:clamp(22px,6vw,31px)!important;letter-spacing:1px!important}
+  header .brand-cloud{font-size:14px!important;letter-spacing:1.4px!important}
+  header .brand-copy small{font-size:9px!important;letter-spacing:.7px!important}
+}
+
+
+/* READABILITY FIX — strong contrast, solid lettering, no faint gradient text */
+header .brand-main{
+  background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;
+  color:#fff8e8!important;-webkit-text-fill-color:#fff8e8!important;
+  font-weight:950!important;letter-spacing:1.35px!important;line-height:1.08!important;
+  text-shadow:0 2px 0 #6d5127,0 4px 10px rgba(0,0,0,.72)!important;
+}
+header .brand-cloud{
+  background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;
+  color:#f4d58e!important;-webkit-text-fill-color:#f4d58e!important;
+  font-weight:900!important;letter-spacing:1.5px!important;line-height:1.25!important;
+  text-shadow:0 2px 5px rgba(0,0,0,.78)!important;
+}
+header .brand-copy small{
+  color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;
+  font-size:13px!important;font-weight:850!important;letter-spacing:.55px!important;
+  line-height:1.45!important;text-shadow:0 2px 5px rgba(0,0,0,.85)!important;
+}
+header .brand-copy small[style]{
+  color:#fff4d8!important;-webkit-text-fill-color:#fff4d8!important;
+  font-size:13px!important;font-weight:800!important;
+}
+@media(max-width:700px){
+  header .brand{gap:12px!important;padding:13px 12px!important}
+  header .brand-crest{flex:0 0 116px!important;width:116px!important;height:116px!important}
+  header .brand-main{font-size:clamp(22px,6vw,29px)!important;letter-spacing:.65px!important}
+  header .brand-cloud{font-size:14px!important;letter-spacing:.75px!important}
+  header .brand-copy small{font-size:11px!important;letter-spacing:.25px!important}
+  header .brand-copy small[style]{font-size:11px!important}
+}
+
+
+/* Royal 5 KM delivery feature box — compact size only */
+.hero .delivery-royal{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:2px;width:min(100%,290px);margin:14px auto 6px;padding:8px 15px;
+  border:2px solid #d8b66c;border-radius:15px;
+  background:linear-gradient(135deg,#0b3027 0%,#185743 52%,#0d392e 100%);
+  color:#fff4d5;font-family:Georgia,serif;font-size:15px;font-weight:900;
+  letter-spacing:1px;text-shadow:0 2px 4px #0009;
+  box-shadow:0 7px 17px rgba(10,42,32,.25),inset 0 1px 0 rgba(255,255,255,.18);
+  position:relative;
+}
+.hero .delivery-royal:before,.hero .delivery-royal:after{
+  content:"";position:absolute;top:6px;bottom:6px;width:4px;
+  border-top:1px solid #e5c77f;border-bottom:1px solid #e5c77f;
+}
+.hero .delivery-royal:before{left:6px;border-left:1px solid #e5c77f}
+.hero .delivery-royal:after{right:6px;border-right:1px solid #e5c77f}
+.delivery-crown{color:#f2d17f;font-size:20px;line-height:1}
+.hero .delivery-royal strong{color:#ffdc83;font-size:20px}
+.delivery-sub{font-family:Arial,sans-serif;font-size:9px;letter-spacing:1.6px;color:#e9d6a7;font-weight:800}
+@media(max-width:700px){.hero .delivery-royal{width:min(82%,270px);padding:7px 12px;font-size:13px;margin:11px auto 5px}.hero .delivery-royal strong{font-size:18px}}
+
+.daily-menu-text{padding:10px 12px;margin:10px 0!important;border:1px dashed #c9a45d;border-radius:10px;background:#fff8e9;color:#285344;font-weight:700;line-height:1.55;white-space:pre-wrap;min-height:42px}
+/* High-contrast deep-red text for the editable Breakfast, Lunch and Dinner menu. */
+#meals .card p.daily-menu-text,
+#meals .card p#menuBreakfast,
+#meals .card p#menuLunch,
+#meals .card p#menuDinner{
+  background:#fff8e9!important;
+  color:#8b0000!important;
+  -webkit-text-fill-color:#8b0000!important;
+  text-shadow:none!important;
+  font-size:18px!important;
+  font-weight:900!important;
+  line-height:1.7!important;
+  opacity:1!important;
+  border:2px solid #8b0000!important;
+  letter-spacing:.15px!important;
+}
+
+/* Full Menu & Add-ons — elegant, mobile-first royal presentation */
+#new-menu{padding-top:clamp(34px,5vw,58px);padding-bottom:clamp(42px,6vw,70px)}
+#new-menu>h2{font-size:clamp(30px,5vw,42px);letter-spacing:.2px;color:#173f35}
+#new-menu>.sub{max-width:850px}
+#new-menu #editableMenuContent{max-width:1180px;margin:24px auto 0}
+#new-menu .menu-category-box{padding:clamp(14px,2.5vw,24px)!important;margin:26px 0!important;border:2px solid #c9a45b!important;border-radius:24px!important;background:linear-gradient(145deg,#fffaf0,#f4ead5 52%,#eaf1e8)!important;box-shadow:0 12px 30px rgba(35,55,42,.12)!important}
+#new-menu .menu-category-box>div:first-child{padding:4px 4px 12px;border-bottom:1px solid #dfc998}
+#new-menu .menu-category-box>div:first-child h2{font-family:Georgia,serif;font-size:clamp(21px,3.5vw,29px)!important;line-height:1.25;color:#174b39!important;text-align:left}
+#new-menu .menu-category-box>div:first-child span{background:linear-gradient(135deg,#f5e6bd,#e7d09a)!important;border:1px solid #d2b36e;color:#60451e!important}
+#new-menu .cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:18px;margin-top:18px}
+#new-menu .card{min-width:0;display:flex;flex-direction:column;align-items:center;padding:17px 15px 19px;border:1px solid #c9a45b;background:linear-gradient(155deg,#17483d,#10382f 72%,#183f42);border-radius:20px;box-shadow:0 10px 24px rgba(13,49,39,.18)}
+#new-menu .card img{height:172px;max-width:100%;object-fit:cover;border-radius:14px;border:1px solid #d8bd83;background:#fff7e8}
+#new-menu .card h3{font-size:clamp(19px,2.5vw,22px);min-height:2.4em;color:#ffe3a0;text-align:center}
+#new-menu .card p{flex:1;color:#fff8e9;font-size:14px;line-height:1.55;text-align:center}
+#new-menu .card .price{margin:8px auto 12px}
+#new-menu .card .btn{width:min(100%,220px);margin:4px auto 0;padding:12px 16px;background:linear-gradient(135deg,#f2d58b,#c4933d);color:#173b2f;border:1px solid #ffebbb;font-weight:950}
+@media(max-width:600px){#new-menu .menu-category-box{margin:18px 0!important;border-radius:18px!important}#new-menu .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}#new-menu .card{padding:12px 9px;border-radius:15px}#new-menu .card img{height:112px}#new-menu .card h3{font-size:16px;min-height:0}#new-menu .card p{font-size:12px}#new-menu .card .price{font-size:23px;min-width:86px;padding:6px 12px}#new-menu .card .btn{font-size:12px;padding:10px 7px}}
+@media(max-width:360px){#new-menu .cards{grid-template-columns:1fr}#new-menu .card img{height:160px}}
+
+
+/* Profile-only refresh: soft light blue palette */
+header{
+  background:linear-gradient(115deg,#eaf3fb 0%,#dfeefa 55%,#edf6fc 100%)!important;
+  border-bottom:2px solid #c5dced!important;
+  box-shadow:0 6px 20px rgba(52,94,128,.10)!important;
+}
+header .brand{
+  background:linear-gradient(145deg,#fafdff 0%,#e8f3fc 100%)!important;
+  border:1px solid #c7ddec!important;
+  box-shadow:0 6px 18px rgba(57,105,143,.10)!important;
+}
+header .brand:after{border-color:#d3e5f2!important}
+header .brand-crest{
+  background:linear-gradient(145deg,#f7fcff,#dcecf8)!important;
+  border-color:#c2d9eb!important;
+  box-shadow:inset 0 1px 0 #fff,0 4px 12px rgba(63,111,149,.10)!important;
+}
+header .brand-main{
+  color:#315f86!important;
+  -webkit-text-fill-color:#315f86!important;
+  text-shadow:0 1px 0 #fff,0 3px 8px rgba(49,95,134,.12)!important;
+}
+header .brand-cloud{
+  color:#557e9f!important;
+  -webkit-text-fill-color:#557e9f!important;
+}
+header .brand-copy small{color:#66849d!important}
+@media(max-width:700px){
+  header{background:linear-gradient(115deg,#eaf3fb,#dfeefa)!important}
+  header .brand{background:linear-gradient(145deg,#fafdff,#e8f3fc)!important}
+}
+
+
+/* HERITAGE ELITE — deep royal blue, stronger contrast and readable text */
+body{
+ background:radial-gradient(ellipse at 15% 0%,#294f85 0%,transparent 42%),
+ linear-gradient(145deg,#071b49 0%,#102c62 52%,#07183f 100%) !important;
+ color:#fff8e8 !important;
+}
+header{
+ background:linear-gradient(115deg,#061844 0%,#0b2c68 52%,#061844 100%) !important;
+ border-bottom:4px solid #e8c45f !important;
+ box-shadow:0 8px 26px rgba(0,0,0,.35) !important;
+}
+.brand{
+ background:linear-gradient(145deg,#fffdf4,#e8edf8) !important;
+ border:2px solid #e8c45f !important;
+}
+.brand-main{color:#09265d!important;-webkit-text-fill-color:#09265d!important;text-shadow:0 1px 0 #fff,0 2px 0 #f3d58a!important}
+.brand-cloud{color:#173f7a!important;-webkit-text-fill-color:#173f7a!important}
+.brand small{background:#e9f0fb!important;color:#0b2a62!important;border-color:#c8d6ed!important}
+.brand-crest{background:linear-gradient(145deg,#fffdf4,#dce8fb)!important;border:2px solid #e8c45f!important}
+nav a{color:#fff!important;text-shadow:0 1px 2px #00102e!important;font-size:15px!important}
+nav a:hover,nav a:focus-visible{background:#f1d477!important;color:#09265d!important}
+.royal-ticker{background:linear-gradient(90deg,#061844,#174c9a 50%,#061844)!important;border-color:#e8c45f!important;color:#fff8e8!important}
+.hero{
+ background:radial-gradient(circle at 12% 18%,#315d9b 0 8%,transparent 30%),
+ radial-gradient(circle at 88% 82%,#193f7c 0 12%,transparent 34%),
+ linear-gradient(130deg,#0a2458 0%,#153c7c 52%,#071b49 100%)!important;
+ border-bottom:4px solid #e8c45f!important;
+}
+.hero h1,section h2{color:#ffe39a!important;text-shadow:0 2px 4px #00102e!important}
+.hero p,.sub{color:#f1f5ff!important}
+section,#todayMenu,.light,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(140deg,#0b2455 0%,#12366e 55%,#081b46 100%)!important;
+ color:#fff8e8!important;
+}
+.card,.order-area,.review-box{
+ background:linear-gradient(150deg,#102f68 0%,#0a214e 100%)!important;
+ color:#fffaf0!important;border:1px solid #e2c46d!important;
+ box-shadow:0 15px 34px rgba(0,0,0,.28)!important;
+}
+.card h3{color:#ffe39a!important}
+.card p,.review-box p{color:#f4f6ff!important}
+.card img{background:#eaf0f8!important;border:2px solid #e8c45f!important}
+.thali-card{background:linear-gradient(150deg,#183d7b,#09204e)!important;border:2px solid #f0cf70!important}
+.thali-card h3{color:#ffe39a!important}
+.thali-card p{color:#fff!important}
+.price{background:linear-gradient(135deg,#ffe7a1,#d4a83f)!important;color:#09265d!important;border:1px solid #fff1c5!important}
+.total{background:linear-gradient(135deg,#071b49,#17437f)!important;color:#ffe39a!important;border:1px solid #e8c45f!important}
+.btn{background:linear-gradient(135deg,#e8c45f,#b88a2d)!important;color:#071b49!important;border:1px solid #fff0b8!important;font-weight:900!important}
+label{color:#ffe6a8!important}
+input,select,textarea{background:#fffdf6!important;color:#132d52!important;border:1px solid #d9c47f!important}
+input::placeholder,textarea::placeholder{color:#64758c!important}
+#menuDate{background:#fff5d8!important;color:#0b2b61!important;border-color:#e8c45f!important}
+.quick-rating-inline{background:#fffdf6!important;border-color:#e8c45f!important}
+.quick-rating-inline span{color:#173f7a!important}
+footer{background:linear-gradient(120deg,#041333,#0b2c68 55%,#041333)!important;border-top:4px solid #e8c45f!important}
+footer h3{color:#ffe39a!important}
+footer p{color:#fff8e8!important}
+footer a{color:#ffe39a!important}
+#googleReviewContinue{background:linear-gradient(135deg,#2867bd,#0b2c68)!important;color:white!important}
+@media(max-width:700px){
+ header{background:linear-gradient(115deg,#061844,#0b2c68)!important}
+ nav a{background:#ffffff18!important;color:#fff!important}
+ .brand{background:linear-gradient(145deg,#fffdf4,#e8edf8)!important}
+}
+
+
+/* HERITAGE ELITE THALI — final royal profile treatment */
+body{background-color:#061735!important}
+body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.035;background-image:url("./heritage-elite-profile.svg");background-repeat:repeat;background-size:190px 190px}
+header{background:linear-gradient(135deg,#071a3b 0%,#0b2b5b 55%,#04132e 100%)!important;border-bottom:3px solid #e5bd62!important;box-shadow:0 10px 28px #0008!important}
+header .brand{background:linear-gradient(145deg,#12386f 0%,#082451 58%,#04132d 100%)!important;border:2px solid #e5bd62!important;border-radius:22px!important;box-shadow:0 14px 30px #0008,inset 0 0 0 4px #ffffff12,inset 0 2px 10px #fff2!important;color:#fff5dc!important}
+header .brand-crest{border:2px solid #f2d58b!important;border-radius:50%!important;box-shadow:0 0 0 4px #d6ad5530,0 8px 20px #0008!important}
+header .brand-main{color:#ffe39a!important;text-shadow:0 1px 0 #9a7026,0 3px 0 #4d3a19,0 6px 14px #000b!important}
+header .brand-cloud,header .brand small{color:#fff0c4!important}
+nav a{color:#ffebbd!important;border:1px solid #d6ad5566!important;border-radius:999px!important;padding:8px 12px!important;background:#ffffff0b!important}
+nav a:hover,nav a:focus-visible{background:linear-gradient(135deg,#e8c45f,#b88a2d)!important;color:#071b49!important}
+@media(max-width:700px){header .brand{background:linear-gradient(145deg,#12386f,#04132d)!important}nav a{background:#ffffff16!important;color:#fff!important}}
+</style>
+<style>
+#pwaInstallButton{display:none;position:fixed;z-index:9998;left:50%;bottom:18px;transform:translateX(-50%);border:2px solid #f1d58d;border-radius:999px;padding:14px 22px;background:linear-gradient(135deg,#174b3c,#0d392e);color:#fff;font-size:15px;font-weight:900;box-shadow:0 8px 24px #0004;cursor:pointer;white-space:nowrap}#pwaInstallButton.show{display:block}
+#accountModal{display:none;position:fixed;inset:0;z-index:9999;background:#071d18c9;padding:18px;overflow:auto;align-items:center;justify-content:center}
+#accountModal.open{display:flex}
+#accountCard{width:min(100%,460px);background:linear-gradient(145deg,#fffaf0,#e7f0e7);border:2px solid #d6b56e;border-radius:22px;padding:22px;box-shadow:0 20px 60px #0006;color:#173b34}
+#accountCard h2{margin:0 0 8px;color:#174b3c}
+#accountCard label{display:block;text-align:left;margin:11px 0 5px;font-weight:800}
+#accountCard input{width:100%;padding:13px;border:1px solid #cdbb95;border-radius:10px;font-size:16px;background:#fff}
+#accountCard button{border:0;border-radius:12px;padding:12px 16px;font-weight:900;cursor:pointer}
+#accountTabs{display:flex;gap:8px;margin:14px 0}
+#accountTabs button{flex:1;background:#e6eadf;color:#174b3c}
+#accountTabs button.active{background:#174b3c;color:#fff}
+#accountSubmit{width:100%;margin-top:16px;background:linear-gradient(135deg,#d6b56e,#a87931);color:white}
+#customerLoginSubmit{display:block;width:100%;min-height:52px;margin-top:16px;background:linear-gradient(135deg,#174b3c,#0d392e);color:#fff;font-size:17px;letter-spacing:.4px;position:relative;z-index:2;pointer-events:auto;touch-action:manipulation}
+#accountSubmit,#customerLoginSubmit{min-height:50px;touch-action:manipulation}#accountCard input[type="password"]{letter-spacing:.2px}
+#accountClose{float:right;background:#eee4d2;color:#173b34}
+#accountStatus{min-height:24px;font-size:13px;margin-top:10px;white-space:pre-wrap}
+.account-note{font-size:12px;color:#5d7067}
+/* CLOUD KITCHEN — larger, clearer royal subtitle */
+header .brand-cloud{font-size:clamp(22px,2.8vw,30px)!important;letter-spacing:2px!important;line-height:1.2!important}
+@media(max-width:700px){header .brand-cloud{font-size:20px!important;letter-spacing:1.5px!important}}
+
+/* Profile refresh: medium royal sky-blue, larger portrait, readable lettering */
+header .brand{background:linear-gradient(135deg,#174b83 0%,#286da5 48%,#174675 100%)!important;border:2px solid #e8c45f!important;border-radius:24px!important;box-shadow:0 8px 22px rgba(0,12,42,.28),inset 0 1px 0 rgba(255,255,255,.22)!important;padding:16px 20px!important;gap:20px!important}
+header .brand-crest{flex:0 0 176px!important;width:176px!important;height:176px!important;object-fit:contain!important;border-radius:22px!important;background:#16477c!important;border:3px solid #f0cf70!important;box-shadow:0 5px 16px rgba(0,0,0,.35)!important}
+header .brand-main{color:#fff4d4!important;-webkit-text-fill-color:#fff4d4!important;font-size:clamp(29px,4.3vw,42px)!important;line-height:1.08!important;letter-spacing:1.2px!important;text-shadow:0 2px 3px #071b49,0 0 1px #071b49!important}
+header .brand-cloud{color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:clamp(22px,2.8vw,30px)!important;text-shadow:0 2px 3px #09244c!important}
+header .brand small{color:#fff2c9!important;background:#214f80!important;border:1px solid #d9b95f!important;font-size:13px!important;text-shadow:0 1px 2px #071b49!important}
+@media(max-width:700px){header .brand{width:100%!important;max-width:100%!important;padding:13px!important;gap:14px!important;border-radius:20px!important}header .brand-crest{flex:0 0 146px!important;width:146px!important;height:146px!important;border-radius:18px!important}header .brand-main{font-size:clamp(25px,7vw,34px)!important}header .brand-cloud{font-size:20px!important}header .brand small{font-size:11px!important}}
+
+
+
+/* HERITAGE ELITE — refined international navy, pearl and champagne palette */
+:root{
+ --red:#a34f3d;--red2:#bd6a50;--green:#294d70;--green2:#37688f;
+ --cream:#f7f6f1;--ink:#203247;--muted:#657486;--gold:#c9a85f;
+ --line:#dce3ea;--shadow:0 14px 34px rgba(26,48,73,.10);
+}
+html{background:#f3f5f8}
+body{
+ background:
+  radial-gradient(ellipse at 8% 8%,rgba(215,190,133,.18),transparent 34%),
+  radial-gradient(ellipse at 92% 44%,rgba(150,181,207,.18),transparent 38%),
+  linear-gradient(145deg,#f8f7f2 0%,#eef2f6 52%,#e7edf3 100%);
+ color:#203247;
+}
+header{
+ background:linear-gradient(110deg,#203b5c 0%,#315779 58%,#203b5c 100%);
+ border-bottom:3px solid #d5b66f;
+ box-shadow:0 8px 26px rgba(24,48,75,.18);
+}
+.brand{background:linear-gradient(145deg,#fffefa,#f1eee5);border:1px solid #d5b66f}
+.brand-main{color:#294d70;-webkit-text-fill-color:#294d70;text-shadow:0 1px 0 #fff,0 3px 0 #e5d5ae,0 6px 12px #203b5c20}
+.brand-cloud{color:#315779;-webkit-text-fill-color:#315779}
+nav a{color:#fffaf0;text-shadow:none}
+nav a:hover,nav a:focus-visible{background:linear-gradient(135deg,#f4e7c8,#dfc68d);color:#203b5c}
+.royal-ticker{background:linear-gradient(90deg,#203b5c,#416b8e 50%,#203b5c);border-bottom-color:#d5b66f}
+.hero{
+ background:
+  radial-gradient(circle at 12% 18%,rgba(220,194,137,.30) 0 8%,transparent 30%),
+  radial-gradient(circle at 88% 82%,rgba(153,184,209,.25) 0 12%,transparent 34%),
+  linear-gradient(125deg,#e9edf1 0%,#fffdf7 48%,#e4edf4 100%);
+ border-bottom:4px solid #c9a85f;
+}
+.hero h1,section h2{color:#203b5c}
+.hero p,.sub,.card p,.review-box p{color:#5e7082}
+section,#todayMenu,.light,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,#f8f7f2 0%,#edf2f6 55%,#e5edf3 100%);
+}
+#meals,#location{background:linear-gradient(135deg,#e9eff4,#f8f5ec)}
+#tiffin,#reviews{background:linear-gradient(135deg,#f8f4e9,#e8eff5)}
+#order,#contact{background:linear-gradient(135deg,#e4edf4,#f6f1e5)}
+.card,.order-area,.review-box{
+ background:linear-gradient(155deg,#fffefa 0%,#f3f5f6 100%);
+ border:1px solid #d9e0e7;
+ box-shadow:0 14px 34px rgba(31,57,84,.10);
+ color:#203247;
+}
+.card h3{color:#254967;text-shadow:none}
+.card img{background:linear-gradient(135deg,#f5f0e3,#e5edf3);border:1px solid #d8c99f}
+.thali-card{
+ background:linear-gradient(150deg,#203b5c 0%,#315779 58%,#263e58 100%)!important;
+ border:2px solid #d5b66f!important;
+}
+.thali-card h3{color:#f4d995}
+.thali-card p{color:#f3f1e9}
+.price{
+ background:linear-gradient(135deg,#f5e5b8,#d4b36b);
+ border:1px solid #fff0c4;color:#253b50;
+ box-shadow:0 5px 14px rgba(25,48,72,.15),inset 0 1px 0 rgba(255,255,255,.7);
+}
+.total{background:linear-gradient(135deg,#203b5c,#315779);border:1px solid #d5b66f;color:#f6dfa2}
+.btn{background:linear-gradient(135deg,#3d6c91,#254967);color:#fffdf7;border:1px solid #b9c9d6;box-shadow:0 7px 18px rgba(32,59,92,.20)}
+.btn:hover{filter:brightness(1.10)}
+.hero .btn:first-of-type{background:linear-gradient(135deg,#d8b96f,#aa823b);color:#203247;border-color:#f1dfad}
+label{color:#29445d}
+input,select,textarea{background:#fffefa;color:#203247;border-color:#d4dce4}
+input:focus,select:focus,textarea:focus{border-color:#527da0;box-shadow:0 0 0 3px #527da020}
+#menuDate{background:#fffaf0;color:#315779;border-color:#d8c18a}
+.quick-rating-inline{background:linear-gradient(135deg,#fffefa,#f0f2f4);border-color:#d8c99f}
+.quick-rating-inline span{color:#315779}
+footer{background:linear-gradient(120deg,#1b304b,#294d70 55%,#1b304b);border-top:4px solid #d5b66f}
+footer h3{color:#f0d28d!important}
+footer p{color:#f6f2e8}
+footer a{color:#f1d18a!important}
+#googleReviewContinue{background:linear-gradient(135deg,#416f98,#254967)}
+@media(max-width:700px){
+ header{background:linear-gradient(110deg,#203b5c,#315779)}
+ nav a{background:#ffffff12}
+ .hero{background:linear-gradient(145deg,#e9edf1,#fffdf7 52%,#e4edf4)}
+}
+
+/* Visibility safeguard: keep Google Review and Location sections readable */
+#reviews{display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:1!important;min-height:220px!important;padding:42px 16px!important}
+#reviews h2,#reviews>.sub{display:block!important;visibility:visible!important;opacity:1!important}
+#reviews .review-box{display:block!important;visibility:visible!important;opacity:1!important;max-width:590px!important;margin:20px auto!important}
+#reviews #googleReviewContinue{display:block!important;visibility:visible!important;opacity:1!important;color:#fff!important}
+#location{display:block!important;visibility:visible!important;opacity:1!important}
+#location .sub,#location .btn{visibility:visible!important;opacity:1!important}
+
+/* FINAL PROFILE LEGIBILITY FIX — medium sky blue with high-contrast lettering */
+header .brand{
+ background:linear-gradient(135deg,#286b9f 0%,#3b83b7 52%,#245d91 100%)!important;
+ border:2px solid #e8c66f!important;
+ box-shadow:0 9px 24px rgba(8,35,72,.28),inset 0 1px 0 rgba(255,255,255,.22)!important;
+}
+header .brand-main{
+ display:block!important;
+ color:#fffdf5!important;-webkit-text-fill-color:#fffdf5!important;
+ background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;
+ font-family:Georgia,serif!important;font-weight:900!important;
+ font-size:clamp(30px,4.6vw,43px)!important;
+ line-height:1.14!important;letter-spacing:.7px!important;
+ text-shadow:0 2px 2px #102d55,0 3px 7px rgba(0,0,0,.55)!important;
+}
+header .brand-cloud{
+ display:block!important;
+ color:#ffe7a6!important;-webkit-text-fill-color:#ffe7a6!important;
+ background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;
+ font-family:Georgia,serif!important;font-size:clamp(21px,2.8vw,29px)!important;
+ font-weight:900!important;line-height:1.3!important;letter-spacing:1px!important;
+ text-shadow:0 2px 4px #102d55!important;
+}
+header .brand-copy small{
+ display:block!important;max-width:100%!important;
+ color:#fff!important;-webkit-text-fill-color:#fff!important;
+ background:rgba(8,39,78,.42)!important;border:1px solid #f0d58b!important;
+ font-size:12px!important;font-weight:900!important;line-height:1.45!important;
+ letter-spacing:.35px!important;text-shadow:0 1px 3px #061b3d!important;
+ padding:5px 9px!important;border-radius:8px!important;
+}
+header .brand-copy small[style]{
+ color:#fff4cf!important;-webkit-text-fill-color:#fff4cf!important;
+ background:transparent!important;border:0!important;
+}
+@media(max-width:700px){
+ header .brand{gap:12px!important;padding:12px!important}
+ header .brand-main{font-size:clamp(25px,7vw,34px)!important;letter-spacing:.35px!important;line-height:1.16!important}
+ header .brand-cloud{font-size:19px!important;letter-spacing:.5px!important}
+ header .brand-copy small{font-size:10px!important;letter-spacing:.15px!important;padding:4px 6px!important}
+}
+</style>
+</head><body>
+<header><div class="brand"><img class="brand-crest" src="./heritage-elite-profile.svg?v=3" alt="HERITAGE ELITE THALI Royal Taste Indian Tradition profile logo"><div class="brand-copy"><span class="brand-main">HERITAGE ELITE<br>THALI</span><span class="brand-cloud">Cloud Kitchen</span><small>ROYAL TASTE · PREMIUM FOOD</small><small style="display:block;margin-top:6px;background:transparent;border:0;padding:0;font-size:12px;color:#79613a">Royal Taste • Indian Tradition</small></div></div><nav><a href="#home">Home</a><a href="#meals">Meals</a><a href="#menu">Menu</a><a href="#new-menu">Full Menu &amp; Add-ons</a><a href="#order">Order</a><a href="#reviews">Google Review ⭐</a><a href="#contact">Contact</a><a href="#location">Location 📍</a><a href="#account" id="accountOpenLink">👤 Sign Up / Login</a><a href="./admin.html">🔐 Admin Panel</a><a href="https://www.instagram.com/heritageelitethalicloudkitchen?jplx=cmRlZnV0NTJ1MDhi" target="_blank" rel="noopener">Instagram 📸</a></nav></header>
+
+<div id="accountQuickAccess" style="display:flex;justify-content:center;align-items:center;padding:14px 12px;background:linear-gradient(90deg,#102f26,#1c6048,#102f26);border-bottom:2px solid #d6b56e">
+ <a href="#account" id="accountQuickButton" style="display:inline-block;background:linear-gradient(135deg,#f2d58b,#bd8a3c);color:#173b2f;padding:12px 24px;border-radius:30px;font-weight:900;text-decoration:none;letter-spacing:.4px;box-shadow:0 4px 14px #0003">👤 CUSTOMER SIGN UP / LOGIN</a>
+</div>
+
+
+
+<div id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+ <div id="accountCard">
+  <button type="button" id="accountClose" aria-label="Close">✕</button>
+  <h2 id="accountTitle">Customer Account</h2>
+  <p class="account-note">HERITAGE ELITE THALI · Secure customer access</p>
+  <div id="accountTabs"><button type="button" id="signupTab" class="active">Create Account</button><button type="button" id="loginTab">Login</button></div>
+  <form id="signupForm">
+   <label for="signupName">Full name</label><input id="signupName" autocomplete="name" required placeholder="Your full name">
+   <label for="signupEmail">Email address *</label><input id="signupEmail" type="email" autocomplete="email" required placeholder="Your email address">
+   <label for="signupPhone">Mobile number</label><input id="signupPhone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digit mobile number">
+   <label for="signupPassword">Create password</label><input id="signupPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters">
+   <label for="signupConfirmPassword">Confirm password</label><input id="signupConfirmPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Enter password again">
+   <button id="accountSubmit" type="button">CREATE CUSTOMER ACCOUNT</button>
+  </form>
+  <form id="customerLoginForm" hidden>
+   <label for="customerEmailLogin">Email address</label><input id="customerEmailLogin" type="email" autocomplete="email" required placeholder="Registered email address">
+   <label for="customerPasswordLogin">Password</label><input id="customerPasswordLogin" type="password" autocomplete="current-password" required placeholder="Your password">
+   <button id="customerLoginSubmit" type="button">LOGIN</button>
+  </form>
+  <div id="accountLoggedIn" hidden style="padding:14px;border:1px solid #b7d4bf;border-radius:14px;background:#f0faf1;margin-top:12px"><strong id="accountWelcome">You are signed in.</strong><p class="account-note">Your customer account is active on this device.</p><button type="button" id="customerLogout" style="background:#8b3028;color:#fff;width:100%">LOG OUT</button></div>
+  <div id="accountStatus" role="status"></div>
+  <p class="account-note">Email verification is required for new accounts. Your mobile number is saved for order contact. Admin access is separate.</p>
+ </div>
+</div>
+<div style="width:min(94%,760px);margin:12px auto 16px;text-align:center">
+ <a href="#onlinePaymentBox" style="display:block;padding:14px 16px;border:2px solid #d8b66c;border-radius:15px;background:linear-gradient(135deg,#15533d,#0b3027);color:#fff!important;text-decoration:none;font-weight:900;font-size:clamp(14px,3.5vw,18px);letter-spacing:.2px;box-shadow:0 6px 16px #173d3030">💳 PAY ONLINE &amp; VIEW UPI QR CODE</a>
+ <p style="margin:7px 4px 0;color:#8b2b20;font-size:13px;font-weight:800;line-height:1.5">कृपया ऑर्डर की पुष्टि से पहले पूरा भुगतान करें। भुगतान प्राप्त और सत्यापित होने के बाद ही आपका ऑर्डर स्वीकार किया जाएगा।</p>
+</div>
+<div class="royal-ticker" aria-label="Heritage Elite Thali food services">
+  <div class="royal-ticker-track">
+    <span class="gold">♛ HERITAGE ELITE THALI ♛</span>
+    <span>⭐ SPECIAL THALI</span><span>🌅 BREAKFAST</span><span>☀️ LUNCH</span><span>🌙 DINNER</span><span>🍱 TIFFIN SERVICE</span>
+    <span class="gold">CLEAN • HYGIENIC • FRESH FOOD</span><span>PURE VEGETARIAN • ZIRAKPUR</span>
+  </div>
+</div>
+<div class="quick-order-strip" style="width:min(96%,760px);box-sizing:border-box;margin:12px auto 14px;padding:8px 10px;border:2px solid #d8b66c;border-radius:18px;background:linear-gradient(135deg,#fff8e8,#f1dfb8);box-shadow:0 6px 18px #173d3022;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap;white-space:nowrap;overflow-x:auto"><a href="#order" style="flex:1 1 0;min-width:0;text-align:center;box-sizing:border-box;padding:10px 7px;border-radius:12px;border:1px solid #d8b66c;background:linear-gradient(135deg,#15533d,#0b3027);color:#fff!important;text-decoration:none;font-size:clamp(10px,2.2vw,14px);font-weight:900;box-shadow:0 4px 10px #0002">🧑‍🍳🛵 ORDER NOW</a><span aria-disabled="true" title="Order link will be added soon" style="flex:1 1 0;min-width:0;text-align:center;box-sizing:border-box;padding:10px 7px;border-radius:12px;border:1px solid #d8b66c;background:linear-gradient(135deg,#b9232d,#861923);color:#fff!important;text-decoration:none;font-size:clamp(10px,2.2vw,14px);font-weight:900;box-shadow:0 4px 10px #0002">🛵🍱 ZOMATO</span><span aria-disabled="true" title="Order link will be added soon" style="flex:1 1 0;min-width:0;text-align:center;box-sizing:border-box;padding:10px 7px;border-radius:12px;border:1px solid #d8b66c;background:linear-gradient(135deg,#f49b24,#d96a13);color:#fff!important;text-decoration:none;font-size:clamp(10px,2.2vw,14px);font-weight:900;box-shadow:0 4px 10px #0002">🛵🍱 SWIGGY</span></div>
+<div class="hero" id="home"><div class="hero-layout"><div class="hero-copy"><div aria-label="Shahi Punjabi cloud kitchen tagline" style="width:min(100%,900px);box-sizing:border-box;margin:0 auto 12px;padding:14px 18px;border:2px solid #d6ad55;border-radius:16px;background:linear-gradient(135deg,#123d32 0%,#1b5944 52%,#10382f 100%);box-shadow:0 7px 18px #173d3028,inset 0 0 0 3px #ffffff12;color:#fff1cf;font-family:Georgia,serif;font-size:clamp(15px,2.7vw,21px);font-weight:900;letter-spacing:.7px;line-height:1.4;text-align:center;text-shadow:0 2px 3px #071e18">♛ SHAAHI ANDAAZ · ASLI INDIAN SWAAD ♛<span style="display:block;margin-top:4px;font-family:Arial,sans-serif;font-size:clamp(12px,2vw,16px);letter-spacing:.45px;color:#fff8e8">PURE VEGETARIAN CLOUD KITCHEN · FRESHLY PREPARED IN ZIRAKPUR</span></div><div aria-label="Shahi Punjabi food decoration" style="display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.4vw,22px);flex-wrap:wrap;width:min(100%,560px);box-sizing:border-box;margin:0 auto 12px;padding:11px 18px;border:2px solid #c9a45d;border-radius:18px;background:linear-gradient(135deg,#641b22 0%,#922d2c 48%,#4b171e 100%);box-shadow:0 7px 18px #4b171e30,inset 0 0 0 3px #ffffff18;color:#fff7df;font-family:Georgia,serif;font-size:clamp(17px,3.8vw,25px);font-weight:800;letter-spacing:1px;text-shadow:0 2px 3px #260b0b"><span>♛</span><span>🍲</span><span>🥘</span><span style="font-size:clamp(12px,2.5vw,16px);letter-spacing:1.5px">ROYAL INDIAN FLAVOURS</span><span>🫓</span><span>🍛</span><span>♛</span></div><p class="delivery-royal"><span class="delivery-crown">♛</span><span>DELIVERY ALL OVER <strong>ZIRAKPUR</strong></span><span class="delivery-sub">PREMIUM DELIVERY SERVICE</span></p><a href="#order" style="display:inline-block;min-width:125px;box-sizing:border-box;padding:13px 18px;border-radius:13px;border:2px solid #d8b66c;background:linear-gradient(135deg,#15533d,#0b3027);color:#fff!important;text-decoration:none;font-weight:900;letter-spacing:.5px;box-shadow:0 6px 14px #0003">ORDER NOW</a></div></div>
+
+<section id="serviceTimings" class="light" style="padding:28px 16px"><div style="max-width:980px;margin:0 auto;padding:22px 18px;border:2px solid #d5b46c;border-radius:18px;background:linear-gradient(135deg,#fffaf0,#f7efdc);box-shadow:0 8px 22px #4b30151a"><h2 style="margin:0 0 8px;text-align:center;color:#71302a;font-family:Georgia,serif">🕒 आज का Food Service Time</h2><p style="text-align:center;margin:0 0 18px;color:#5b4934;font-weight:700">ताज़ा शाही पंजाबी भोजन तय समय पर उपलब्ध</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px"><div style="padding:15px 10px;text-align:center;border:1px solid #d8bd83;border-radius:13px;background:#fff"><div style="font-size:22px">🌅</div><strong style="color:#14533f">Breakfast · नाश्ता</strong><div id="breakfastServiceTime" style="font-size:18px;font-weight:900;margin-top:7px;color:#71302a">7:00 AM – 10:30 AM</div></div><div style="padding:15px 10px;text-align:center;border:1px solid #d8bd83;border-radius:13px;background:#fff"><div style="font-size:22px">☀️</div><strong style="color:#14533f">Lunch · दोपहर का भोजन</strong><div id="lunchServiceTime" style="font-size:18px;font-weight:900;margin-top:7px;color:#71302a">12:00 PM – 3:00 PM</div></div><div style="padding:15px 10px;text-align:center;border:1px solid #d8bd83;border-radius:13px;background:#fff"><div style="font-size:22px">🌙</div><strong style="color:#14533f">Dinner · रात का भोजन</strong><div id="dinnerServiceTime" style="font-size:18px;font-weight:900;margin-top:7px;color:#71302a">7:00 PM – 10:30 PM</div></div></div></div></section>
+
+<section id="meals"><h2>Our Daily Meals 🍽️</h2><div style="max-width:980px;margin:12px auto 22px;padding:20px 18px;border:2px solid #d6b467;border-radius:20px;background:linear-gradient(135deg,#173f3b,#20584a);color:#fff8e9;box-shadow:0 12px 28px #102f3826"><div style="font-family:Georgia,serif;font-size:clamp(24px,4vw,32px);font-weight:900;letter-spacing:1.5px;color:#f5d991">ORDER NOW</div><h3 style="margin:7px 0;color:#ffe3a0;font-size:clamp(19px,3vw,24px)">📋 आज का मेन्यू · Today's Menu</h3><p style="margin:0 auto;max-width:820px;color:#fff8e9;font-weight:700;line-height:1.7">पता भरने और ऑर्डर करने से पहले देखें कि आज Breakfast, Lunch, Dinner और Tiffin में क्या मिल रहा है।</p></div><p class="sub">Fresh Pure Vegetarian Meals</p><div class="cards">
+<div class="card"><img id="breakfastImage" src="./images/breakfast.svg" alt="Breakfast"><h3>Breakfast · नाश्ता</h3><p>सुबह का ताज़ा नाश्ता · 7:00 AM–10:30 AM</p><p id="menuBreakfast" class="daily-menu-text">आज का नाश्ता Admin Panel से अपडेट होगा।</p><div class="price" id="priceBreakfast">₹69</div><button id="orderBreakfastBtn" class="btn" type="button">ORDER NOW</button></div>
+<div class="card"><img id="lunchImage" src="./images/lunch.svg" alt="Lunch"><h3>Lunch · दोपहर का भोजन</h3><p>घर जैसा ताज़ा लंच · 12:00 PM–3:00 PM</p><p id="menuLunch" class="daily-menu-text">आज का लंच Admin Panel से अपडेट होगा।</p><div class="price" id="priceLunch">₹79</div><button id="orderLunchBtn" class="btn" type="button">ORDER NOW</button></div>
+<div class="card"><img id="dinnerImage" src="./images/dinner.svg" alt="Dinner"><h3>Dinner · रात का भोजन</h3><p>ताज़ा डिनर · 7:00 PM–10:30 PM</p><p id="menuDinner" class="daily-menu-text">आज का डिनर Admin Panel से अपडेट होगा।</p><div class="price" id="priceDinner">₹80</div><button id="orderDinnerBtn" class="btn" type="button">ORDER NOW</button></div></div></section>
+
+<section id="meal-bowl-combos" class="light"><h2>🥣 Meal Bowl &amp; Combos</h2><p class="sub">रिहायशी इलाकों के लिए Family Pack (3–4 लोग) · À la carte · Party Pack (8–10 लोग)</p><p class="sub">अपनी पसंद के अनुसार आइटम, कीमत और फोटो Admin Panel से अपडेट करें।</p><div id="mealBowlComboContent" class="cards"></div></section>
+
+<section id="new-menu" class="light"><h2>👑 Full Menu &amp; Add-ons</h2><p class="sub">HERITAGE ELITE THALI · ASLI INDIAN SWAD · PURE VEGETARIAN</p><p class="sub" id="menuDate">आज का मेन्यू</p><p class="sub">हर पसंद के लिए ताज़ा, घर जैसा स्वाद। अपना पसंदीदा आइटम चुनें और ORDER NOW करें।</p><div id="editableMenuContent"></div></section>
+
+<section id="order" class="light"><h2>🛒 Place Your Order</h2><p>Fill in your details. Your order will be saved and WhatsApp will open.</p><div class="order-area"><form id="orderForm">
+<label for="customerName">Your Name *</label><input id="customerName" required autocomplete="name" placeholder="Enter your name">
+<label for="customerPhone">Mobile Number *</label><input id="customerPhone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digit mobile number">
+<label for="item">Select Food / Tiffin *</label><select id="item" required><option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Complete Veg Thali</option><option>Special Veg Thali + Kheer</option><option>Daily Tiffin</option><option>Weekly Tiffin</option><option>Monthly Tiffin</option><option>7-Day Pure Veg Tiffin Pack</option><option>15-Day Pure Veg Tiffin Pack</option><option>30-Day Monthly Tiffin Pass</option><option>Tawa Chapati - Single</option><option>Tawa Chapati - Pack of 2</option><option>Tawa Chapati - Pack of 4</option><option>Desi Ghee Chapati - Single</option><option>Desi Ghee Chapati - Pack of 2</option><option>Dal-Chawal Bowl</option><option>Jeera Rice &amp; Dal Combo</option><option>Ghar Ki Sabzi - 250ml</option><option>Ghar Ki Sabzi - 500ml</option><option>Punjabi Sweet Lassi</option><option>Masala Chaachh</option><option>Ghar Ki Kheer</option><option>Fresh Green Salad</option><option>Homemade Achar</option><option>Extra Roti Portion</option><option>Extra Rice Portion</option><option>Ghee / Butter Roti Add-on (2 pcs)</option><option>Extra Dal Bowl (150ml)</option><option>Extra Sabzi Bowl (150ml)</option><option>Curd / Boondi Raita Cup (120ml)</option><option>Papad & Mint Chutney Pack</option><option>Aloo Pyaz Paratha Box</option><option>Paneer Bhurji Paratha Box</option><option>Gobhi Paratha Box</option><option>Mix Veg Paratha Box</option><option>Poha Breakfast Pack</option><option>Upma Breakfast Pack</option><option>Bread Pakora Pack</option><option>Veg Sandwich</option><option>Kulhad Chai / Masala Tea Flask (2 cups)</option><option>Weekend Chole Bhature</option><option>Poori Sabzi</option><option>Rajma Chawal Bowl</option><option>Kadhi Pakora Chawal Bowl</option><option>Dal Makhani Jeera Rice Bowl</option><option>Paneer Tikka Rice Bowl</option><option>Matar Paneer Rice Bowl</option><option>Masala Fries</option><option>Gulab Jamun (2 pcs)</option><option>Suji Halwa Cup</option><option>Cold Coffee</option><option>Executive Special Tray</option><option>5 Office Lunch Boxes</option><option>10 Office Lunch Boxes</option><option>Gulab Jamun (2 pcs)</option><option>Moong Dal Halwa</option><option>Suji Halwa Cup</option><option>Cold Coffee</option></select>
+<label for="quantity">Quantity *</label><input id="quantity" type="number" min="1" max="50" value="1" required>
+<label for="address">Delivery Address *</label><textarea id="address" required placeholder="House number, sector, area, Zirakpur"></textarea>
+<label for="instructions">Additional Instructions</label><textarea id="instructions" placeholder="Any special request?"></textarea>
+<div class="total">Total Amount: ₹<span id="total">99</span></div>
+<div id="onlinePaymentBox" style="margin:18px 0 12px;padding:18px;border:2px solid #d8b66c;border-radius:16px;background:linear-gradient(135deg,#fffaf0,#f3f8ff);text-align:center">
+ <h3 style="margin:0 0 6px;color:#174b39">💳 Online Payment · UPI QR</h3>
+ <p style="margin:4px 0 12px;color:#554b3c">Order amount: <strong>₹<span id="qrPayAmount">99</span></strong></p>
+ <img id="paymentQrImage" src="https://api.qrserver.com/v1/create-qr-code/?size=320x320&margin=12&data=upi%3A%2F%2Fpay%3Fpa%3D7814735783%40ptyes%26pn%3DANIL%2520KUMAR%2520SO%2520SH%2520LAL%2520CHAND" alt="Heritage Elite Thali UPI payment QR code" style="display:block;width:min(100%,280px);height:auto;margin:0 auto 10px;background:#fff;border:8px solid white;border-radius:12px;box-shadow:0 3px 14px #0002">
+ <p style="margin:8px 0;font-weight:700;color:#174b39">UPI ID: 7814735783@ptyes</p>
+ <a id="upiPayButton" href="upi://pay?pa=7814735783%40ptyes&amp;pn=ANIL%20KUMAR%20SO%20SH%20LAL%20CHAND&amp;am=99&amp;cu=INR" style="display:inline-block;margin:8px auto;padding:11px 18px;border-radius:10px;background:#168a45;color:#fff;text-decoration:none;font-weight:800">OPEN UPI APP TO PAY</a>
+ <p style="margin:6px 0;font-size:13px;color:#62594f">QR scan karke upar dikhayi gayi exact amount pay karein. Payment ke baad transaction screenshot WhatsApp par bhejein.</p>
+ <label for="paymentTxnId" style="display:block;margin:12px 0 5px;font-weight:700;color:#174b39">UPI Transaction ID / UTR (optional)</label>
+ <input id="paymentTxnId" type="text" maxlength="40" placeholder="Enter UPI reference number" style="width:100%;box-sizing:border-box;padding:11px;border:1px solid #c9bda8;border-radius:9px">
+ <button type="button" onclick="sendPaymentConfirmation()" style="display:block;width:100%;margin:12px auto 4px;padding:13px 14px;border:0;border-radius:11px;background:#168a45;color:#fff;font-weight:900;font-size:15px">✅ PAYMENT DONE? SEND CONFIRMATION ON WHATSAPP</button>
+ <p style="margin:6px 0;font-size:12px;color:#62594f">Button dabane ke baad WhatsApp mein message SEND karein aur payment screenshot attach karein.</p>
+ <p style="margin:8px 0 0;font-size:12px;color:#8b2b20">Payment verification ke baad hi order Paid mark hoga.</p>
+</div>
+<button class="btn submit" id="submitBtn" type="submit">PLACE ORDER ❤️</button><p class="status" id="orderStatus" aria-live="polite">Order details are securely submitted to HERITAGE ELITE THALI.</p></form></div></section>
+
+<section id="contact" class="light"><h2>Contact HERITAGE ELITE THALI</h2><p>Zirakpur, Punjab · Delivery radius 5 KM</p><p>WhatsApp: +91 98785 44669</p><div style="max-width:560px;margin:18px auto;text-align:left;background:#fff;padding:18px;border:1px solid #e8e1d6;border-radius:18px;box-shadow:var(--shadow)"><label for="contactMessage">Apna message ya problem yahan likhen:</label><textarea id="contactMessage" rows="4" placeholder="Namaste, mujhe aapse yah poochhna hai..."></textarea><button class="btn" type="button" onclick="sendContactWhatsApp()">Send Message on WhatsApp</button></div></section>
+
+<section id="location" class="light"><h2>📍 Find HERITAGE ELITE THALI</h2><p class="sub">40 B, Shiva Enclave, Bhabat, Zirakpur, Punjab 140603</p><p class="sub">Google Maps पर हमारी सही दुकान की लोकेशन खोलें और रास्ता देखें।</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=40%20B%2C%20Shiva%20Enclave%2C%20Bhabat%2C%20Zirakpur%2C%20Punjab%20140603" target="_blank" rel="noopener">OPEN LOCATION IN GOOGLE MAPS</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=40%20B%2C%20Shiva%20Enclave%2C%20Bhabat%2C%20Zirakpur%2C%20Punjab%20140603" target="_blank" rel="noopener">GET DIRECTIONS 📍</a></section>
+
+
+<section id="reviews" class="light"><h2>⭐ Google पर अपना Review दें</h2><p class="sub">आपकी राय हमारे लिए बहुत कीमती है। अपना अनुभव सीधे Google पर साझा करें।</p><div class="review-box" style="text-align:center"><a class="btn" id="googleReviewContinue" href="https://g.page/r/CYXpJuiw8GBnEAE/review" target="_blank" rel="noopener" style="display:block;max-width:420px;margin:18px auto;padding:17px 22px;font-size:19px;background:linear-gradient(135deg,#1a73e8,#1558b0)">⭐ Google पर Review दें</a><p style="font-size:13px;color:#65737c">बटन दबाने पर Google खुलेगा। वहाँ अपनी स्टार रेटिंग और Review लिखकर Submit करें। धन्यवाद! ❤️</p></div></section>
+
+<footer><h3 style="color:#e53935">♛ HERITAGE ELITE THALI CLOUD KITCHEN ♛</h3><p>ASLI INDIAN SWAD · Royal Taste • Indian Tradition</p><p>Pure Vegetarian Cloud Kitchen · Freshly prepared in Zirakpur.</p><p>Mobile: <a href="tel:+919878544669" style="color:inherit;text-decoration:underline">+91 98785 44669</a></p><p>Email: <a id="siteEmailLink" href="mailto:workfromindia99@gmail.com" style="color:inherit;text-decoration:underline">workfromindia99@gmail.com</a></p><p><a href="https://www.instagram.com/heritageelitethalicloudkitchen?jplx=cmRlZnV0NTJ1MDhi" target="_blank" rel="noopener" style="display:inline-block;padding:10px 20px;border:1px solid #f0cd82;border-radius:24px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff!important;border:0">📸 Follow us on Instagram</a></p><p><a href="https://www.facebook.com/share/1AXcdSh14C/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 20px;border:1px solid #f0cd82;border-radius:24px;background:linear-gradient(135deg,#1877f2,#1456b8);color:#fff!important;border:0">📘 Follow us on Facebook</a></p><p>© <span id="year"></span> HERITAGE ELITE THALI CLOUD KITCHEN</p></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+const SUPABASE_URL='https://fjkwcruwogyhtesnteah.supabase.co';
+const SUPABASE_KEY='sb_publishable_ByKiZwCPfWh8SbK354fiQg_6hklf9be';
+const defaults={menu_breakfast:'2 आलू परांठे / मिक्स परांठा, दही, अचार',menu_lunch:'बंद गोभी मटर, स्पेशल दाल, 4 चपाती, चावल, सलाद, अचार',menu_dinner:'आलू गोभी, राजमा चावल, 4 चपाती, सलाद, अचार',menu_tiffin:'आज का टिफिन जल्द अपडेट होगा।',menu_thali:'आज की ₹99 कम्प्लीट वेज थाली जल्द अपडेट होगी।',menu_special_thali:'स्पेशल वेज थाली के साथ स्वादिष्ट खीर',logo_url:'https://fjkwcruwogyhtesnteah.supabase.co/storage/v1/object/public/website-photos/logo/1798179022103-1002128198.png',breakfast_image_url:'./images/breakfast.svg',lunch_image_url:'./images/lunch.svg',dinner_image_url:'./images/dinner.svg',thali_image_url:'./images/heritage-thali.svg',special_thali_image_url:'./images/heritage-thali.svg',tiffin_image_url:'./images/tiffin.svg',breakfast_price:69,lunch_price:79,dinner_price:80,thali_price:99,special_thali_price:149,daily_price:99,weekly_price:899,monthly_price:2999,site_email:'workfromindia99@gmail.com'};
+let settings={...defaults};
+const editableMenuGroups=[
+"📦 Subscriptions · PURE VEG TIFFIN PLANS",[
+["dailyTiffin","Daily Tiffin Pack","आज का ताज़ा, घर जैसा शुद्ध शाकाहारी टिफिन।",99],
+["pack7","7-Day Pure Veg Tiffin Pack","Lunch ya Dinner plan · Salad + Achar included",849],
+["pack15","15-Day Pure Veg Tiffin Pack","Daily home-style meal",1749],
+["pack30","30-Day Monthly Tiffin Pass","Best value for Bhabat / Zirakpur PGs & families",3299]
+],
+"🍛 Mains — Roti, Dal & Rice · HOMESTYLE FAVOURITES",[
+["chapati1","Tawa Chapati / Phulka — Single","Fresh tawa chapati",12],
+["chapati2","Tawa Chapati / Phulka — Pack of 2","Fresh tawa chapati",24],
+["chapati4","Tawa Chapati / Phulka — Pack of 4","Fresh tawa chapati",45],
+["ghee1","Desi Ghee Chapati — Single","Fresh chapati brushed with desi ghee",18],
+["ghee2","Desi Ghee Chapati — Pack of 2","2 fresh chapatis brushed with desi ghee",35],
+["dalchawal","Dal-Chawal Bowl","Homestyle dal + steamed rice + achar",109],
+["jeera","Jeera Rice & Dal Combo","Aromatic rice with tadka dal",129],
+["sabzi250","Ghar Ki Sabzi — 250ml","Daily special · 250ml container",89],
+["sabzi500","Ghar Ki Sabzi — 500ml","Daily special · 500ml container",159]
+],
+"🥤 Drinks & Dessert · SWEET & REFRESHING",[
+["lassi","Punjabi Sweet Lassi","Thick, chilled glass / bottle",69],
+["chaachh","Masala Chaachh","Light digestive option",49],
+["kheer","Ghar Ki Kheer","Creamy rice pudding",79]
+],
+"🥗 Sides & Add-ons · COMPLETE YOUR MEAL",[
+["salad","Fresh Green Salad","Onion, cucumber, tomato, lemon",39],
+["achar","Homemade Achar","Small portion",25],
+["extraRoti","Extra Roti Portion","Quick add-on",20],
+["extraRice","Extra Rice Portion","Quick add-on",59]
+]
+];
+function renderEditableMenu(){
+ const host=document.getElementById('editableMenuContent');if(!host)return;
+ const groups=[];
+ for(let i=0;i<editableMenuGroups.length;i+=2){
+  const group=editableMenuGroups[i],items=editableMenuGroups[i+1];
+  if(typeof group==='string'&&Array.isArray(items))groups.push([group,items]);
+ }
+ host.innerHTML=groups.map(([group,items])=>{
+  const parts=group.split('·'),title=parts[0].trim(),timing=(parts.slice(1).join('·').trim()||'समय Admin Panel से अपडेट करें');
+  return '<section class="menu-category-box" style="margin:22px 0;padding:18px;border:2px solid #d8bd83;border-radius:18px;background:linear-gradient(135deg,#fffaf0,#fff);box-shadow:0 5px 18px #6b4a1b12"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px"><h2 style="font-size:23px;margin:0;color:#174b39">'+title+'</h2><span style="display:inline-block;padding:7px 12px;border-radius:20px;background:#f3e6c9;color:#694b20;font-size:13px;font-weight:800">⏰ '+timing+'</span></div><div class="cards">'+items.map(([id,defaultName,defaultDesc,base])=>{
+   const saved=settings.editable_menu?.[id]||{};let name=saved.name||defaultName,desc=saved.description??defaultDesc;if(id==='familyPack'&&saved.description==='Family portions · choose dishes as required'){name=defaultName;desc=defaultDesc;}if(id==='partyPack'&&saved.description==='Vegetarian party servings · quantity can be customized'){name=defaultName;desc=defaultDesc;}const price=Number(saved.price)||base,available=saved.available!==false;prices[name]=price;const image=saved.image_url||(id==='dailyTiffin'?'./images/tiffin.svg':'./images/lunch.svg');
+   return '<article class="card"><img loading="lazy" id="menu-img-'+id+'" src="'+image.replace(/"/g,'&quot;')+'" alt="'+name.replace(/"/g,'&quot;')+'"><h3>'+name+'</h3><p>'+desc+'</p><div class="price" id="menu-price-'+id+'">₹'+price.toLocaleString('en-IN')+'</div>'+(available?'<button class="btn" type="button" data-menu-order="'+encodeURIComponent(name)+'">ORDER NOW · ₹'+price.toLocaleString('en-IN')+'</button>':'<p style="color:#a52a22;font-weight:900">आज उपलब्ध नहीं है</p>')+'</article>';
+  }).join('')+'</div></section>';
+ }).join('');
+ host.querySelectorAll('[data-menu-order]').forEach(btn=>btn.addEventListener('click',()=>{const name=decodeURIComponent(btn.dataset.menuOrder);const orderSelect=document.getElementById('item');if(orderSelect&&!Array.from(orderSelect.options).some(o=>o.value===name||o.textContent.trim()===name)){const option=document.createElement('option');option.value=name;option.textContent=name;orderSelect.appendChild(option);}window.selectItem(name);}));
+}
+
+const mealBowlComboItems=[
+ ["mealBowl","Veg Meal Bowl","Fresh wholesome vegetarian meal bowl",129],
+ ["vegCombo","Veg Meal Combo","A complete vegetarian combo meal",179],
+ ["familyPack","Family Pack (3–4 People)","Serves 3–4 people · 2 veg dishes (approx. 400ml each), dal (400ml), rice (750g), 8 chapatis, salad & pickle",499],
+ ["partyPack","Party Pack (8–10 People)","Serves 8–10 people · 3 veg dishes (approx. 700ml each), dal (1kg), rice (1.5kg), 16 chapatis, salad & pickle",999]
+];
+function renderMealBowlComboSection(){
+ const host=document.getElementById('mealBowlComboContent');if(!host)return;
+ host.innerHTML=mealBowlComboItems.map(([id,defaultName,defaultDesc,base])=>{
+  const saved=settings.editable_menu?.[id]||{},name=saved.name||defaultName,desc=saved.description??defaultDesc,price=Number(saved.price)||base,available=saved.available!==false;
+  prices[name]=price;
+  const image=saved.image_url||'./images/lunch.svg';
+  const pack=id==='familyPack'||id==='partyPack',serving=id==='familyPack'?'👨‍👩‍👧‍👦 3–4 लोगों के लिए':'🎉 8–10 लोगों के लिए';
+  const cardStyle=pack?'border:3px solid #d6ad58;background:linear-gradient(145deg,#fff4d7 0%,#fffaf0 45%,#e4efe5 100%);box-shadow:0 16px 34px rgba(87,61,22,.18);color:#173b32':'';
+  return '<article class="card" style="'+cardStyle+'"><img loading="lazy" src="'+image.replace(/"/g,'&quot;')+'" alt="'+name.replace(/"/g,'&quot;')+'">'+(pack?'<div style="display:inline-block;margin:10px auto 2px;padding:8px 16px;border-radius:24px;background:linear-gradient(135deg,#d6ad58,#f4df9f);color:#493018;font-weight:900;font-size:16px">'+serving+'</div>':'')+(pack?'<h3 style="display:block;width:100%;box-sizing:border-box;margin:12px 0;padding:12px 10px;border-radius:9px;background:#123f35!important;color:#ffffff!important;font-size:22px;font-weight:1000;line-height:1.3;letter-spacing:.2px;text-shadow:none!important;opacity:1!important;-webkit-text-fill-color:#ffffff!important">'+name+'</h3>':'<h3>'+name+'</h3>')+'<p style="display:inline-block;margin:8px 0;padding:8px 12px;border-left:5px solid #e07b00;border-radius:8px;background:#fff1b8;color:#762900!important;font-weight:900;font-size:15px;line-height:1.45;text-shadow:none;box-shadow:0 2px 8px #8a4b1826">'+desc+'</p><div class="price">₹'+price.toLocaleString('en-IN')+'</div>'+(available?'<button class="btn" type="button" data-bowl-order="'+encodeURIComponent(name)+'">ORDER NOW · ₹'+price.toLocaleString('en-IN')+'</button>':'<p style="color:#a52a22;font-weight:900">आज उपलब्ध नहीं है</p>')+'</article>';
+ }).join('');
+ host.querySelectorAll('[data-bowl-order]').forEach(btn=>btn.addEventListener('click',()=>{
+  const name=decodeURIComponent(btn.dataset.bowlOrder),orderSelect=document.getElementById('item');
+  if(orderSelect&&!Array.from(orderSelect.options).some(o=>o.value===name||o.textContent.trim()===name)){const option=document.createElement('option');option.value=name;option.textContent=name;orderSelect.appendChild(option);}
+  window.selectItem(name);
+ }));
+}
+
+const prices={"Breakfast":99,"Lunch":99,"Dinner":99,"Complete Veg Thali":99,"Special Veg Thali + Kheer":149,"Daily Tiffin":99,"Weekly Tiffin":899,"Monthly Tiffin":2999,"7-Day Pure Veg Tiffin Pack":849,"15-Day Pure Veg Tiffin Pack":1749,"30-Day Monthly Tiffin Pass":3299,"Tawa Chapati - Single":12,"Tawa Chapati - Pack of 2":24,"Tawa Chapati - Pack of 4":45,"Desi Ghee Chapati - Single":18,"Desi Ghee Chapati - Pack of 2":35,"Dal-Chawal Bowl":109,"Jeera Rice & Dal Combo":129,"Ghar Ki Sabzi - 250ml":89,"Ghar Ki Sabzi - 500ml":159,"Punjabi Sweet Lassi":69,"Masala Chaachh":49,"Ghar Ki Kheer":79,"Fresh Green Salad":39,"Homemade Achar":25,"Extra Roti Portion":20,"Extra Rice Portion":59,"Ghee / Butter Roti Add-on (2 pcs)":59,"Extra Dal Bowl (150ml)":49,"Extra Sabzi Bowl (150ml)":59,"Curd / Boondi Raita Cup (120ml)":39,"Papad & Mint Chutney Pack":25,"Aloo Pyaz Paratha Box":99,"Paneer Bhurji Paratha Box":139,"Gobhi Paratha Box":109,"Mix Veg Paratha Box":119,"Poha Breakfast Pack":69,"Upma Breakfast Pack":79,"Bread Pakora Pack":69,"Veg Sandwich":89,"Kulhad Chai / Masala Tea Flask (2 cups)":69,"Weekend Chole Bhature":149,"Poori Sabzi":99,"Rajma Chawal Bowl":139,"Kadhi Pakora Chawal Bowl":139,"Dal Makhani Jeera Rice Bowl":169,"Paneer Tikka Rice Bowl":189,"Matar Paneer Rice Bowl":169,"Masala Fries":89,"Gulab Jamun (2 pcs)":59,"Moong Dal Halwa":69,"Suji Halwa Cup":59,"Cold Coffee":99,"Executive Special Tray":199,"5 Office Lunch Boxes":699,"10 Office Lunch Boxes":1299};
+const item=document.getElementById('item'),quantity=document.getElementById('quantity'),total=document.getElementById('total');
+renderEditableMenu();
+function sendContactWhatsApp(){const field=document.getElementById('contactMessage');const message=field?field.value.trim():'';if(!message){alert('Please write your message first.');if(field)field.focus();return;}const url='https://wa.me/919878544669?text='+encodeURIComponent(message);window.open(url,'_blank');}
+function sendPaymentConfirmation(){
+ const name=document.getElementById('customerName').value.trim();
+ const phone=document.getElementById('customerPhone').value.trim();
+ const food=document.getElementById('item').value;
+ const qty=Number(document.getElementById('quantity').value)||1;
+ const price=prices[food]||99;
+ const amount=price*qty;
+ const txn=document.getElementById('paymentTxnId').value.trim();
+ const message='💳 *PAYMENT CONFIRMATION - HERITAGE ELITE THALI*\\n\\n'+
+ '👤 Customer: '+(name||'Not entered')+'\\n'+
+ '📱 Mobile: '+(phone||'Not entered')+'\\n'+
+ '🍽️ Order: '+food+'\\n'+
+ '🔢 Quantity: '+qty+'\\n'+
+ '💰 Amount paid (customer stated): ₹'+amount+'\\n'+
+ '🔖 UPI Transaction ID / UTR: '+(txn||'Will share in screenshot')+'\\n\\n'+
+ '📸 I have made the UPI payment. Please find my payment screenshot attached and verify it.\\n'+
+ '🙏 Please confirm my order after checking the payment.';
+ window.open('https://wa.me/919878544669?text='+encodeURIComponent(message),'_blank');
+}
+function updateTotal(){const q=Math.max(1,Math.min(50,Number(quantity.value)||1));const amount=(prices[item.value]||99)*q;total.textContent=amount.toLocaleString('en-IN');const qrAmount=document.getElementById('qrPayAmount');if(qrAmount)qrAmount.textContent=amount.toLocaleString('en-IN');const upiButton=document.getElementById('upiPayButton');if(upiButton)upiButton.href='upi://pay?pa=7814735783%40ptyes&pn=ANIL%20KUMAR%20SO%20SH%20LAL%20CHAND&am='+amount+'&cu=INR';}
+window.selectItem=function(name){const orderItem=document.getElementById('item');const orderQty=document.getElementById('quantity');const orderSection=document.getElementById('order');if(!orderItem||!orderQty||!orderSection){alert('Order form is temporarily unavailable. Please refresh the page.');return;}const option=[...orderItem.options].find(o=>o.value===name||o.textContent.trim()===name);if(!option){alert('This item is not available in the order list yet.');return;}orderItem.value=option.value;orderItem.dispatchEvent(new Event('change',{bubbles:true}));orderQty.value='1';orderQty.dispatchEvent(new Event('input',{bubbles:true}));updateTotal();orderSection.scrollIntoView({behavior:'smooth',block:'start'});};
+document.getElementById('orderBreakfastBtn')?.addEventListener('click',()=>window.selectItem('Breakfast'));
+document.getElementById('orderLunchBtn')?.addEventListener('click',()=>window.selectItem('Lunch'));
+document.getElementById('orderDinnerBtn')?.addEventListener('click',()=>window.selectItem('Dinner'));
+item.addEventListener('change',updateTotal);quantity.addEventListener('input',updateTotal);document.getElementById('year').textContent=new Date().getFullYear();
+function applySettings(s){settings={...defaults,...(s||{})};const serviceTimes=settings.editable_menu?._service_timings||{};[['breakfastServiceTime','breakfast'],['lunchServiceTime','lunch'],['dinnerServiceTime','dinner']].forEach(([id,key])=>{const el=document.getElementById(id);if(el)el.textContent=serviceTimes[key]||({breakfast:'7:00 AM – 10:30 AM',lunch:'12:00 PM – 3:00 PM',dinner:'7:00 PM – 10:30 PM'}[key]);});const menuFields=[['menuBreakfast','menu_breakfast'],['menuLunch','menu_lunch'],['menuDinner','menu_dinner'],['menuTiffin','menu_tiffin'],['menuThali','menu_thali'],['menuSpecialThali','menu_special_thali']];menuFields.forEach(([id,key])=>{const el=document.getElementById(id);if(el)el.textContent=settings[key]||'आज का मेन्यू अपडेट हो रहा है।';});const dateEl=document.getElementById('menuDate');if(dateEl)dateEl.textContent='आज का मेन्यू · '+new Date().toLocaleDateString('hi-IN',{day:'numeric',month:'long',year:'numeric'});prices.Breakfast=Number(settings.breakfast_price)||99;prices.Lunch=Number(settings.lunch_price)||99;prices.Dinner=Number(settings.dinner_price)||99;prices['Complete Veg Thali']=Number(settings.thali_price)||99;prices['Special Veg Thali + Kheer']=Number(settings.special_thali_price)||149;prices['Daily Tiffin']=Number(settings.daily_price)||99;prices['Weekly Tiffin']=Number(settings.weekly_price)||899;prices['Monthly Tiffin']=Number(settings.monthly_price)||2999;[['menuBreakfastPrice',prices.Breakfast],['menuLunchPrice',prices.Lunch],['menuDinnerPrice',prices.Dinner],['menuTiffinPrice',prices['Daily Tiffin']],['menuThaliPrice',prices['Complete Veg Thali']]].forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.textContent='₹'+Number(value).toLocaleString('en-IN');});const setImg=(id,key)=>{const el=document.getElementById(id);if(el&&settings[key]){let imageUrl=settings[key];if(id==='dinnerImage')imageUrl+=(imageUrl.includes('?')?'&':'?')+'dinner_refresh='+Date.now();el.src=imageUrl;}};setImg('breakfastImage','breakfast_image_url');setImg('lunchImage','lunch_image_url');setImg('dinnerImage','dinner_image_url');setImg('thaliImage','thali_image_url');setImg('specialThaliImage','special_thali_image_url');setImg('tiffinImage','tiffin_image_url');setImg('weeklyTiffinImage','weekly_tiffin_image_url');setImg('monthlyTiffinImage','monthly_tiffin_image_url');[['priceBreakfast','breakfast_price'],['priceLunch','lunch_price'],['priceDinner','dinner_price'],['priceThali','thali_price'],['priceSpecialThali','special_thali_price'],['priceDaily','daily_price'],['priceWeekly','weekly_price'],['priceMonthly','monthly_price']].forEach(([id,key])=>{const el=document.getElementById(id);if(el)el.textContent='₹'+(Number(settings[key]||(key==='thali_price'?99:key==='special_thali_price'?149:99))).toLocaleString('en-IN');});const emailLink=document.getElementById('siteEmailLink');if(emailLink){const address=settings.site_email||defaults.site_email;emailLink.href='mailto:'+address;emailLink.textContent=address;}renderEditableMenu();renderMealBowlComboSection();updateTotal();}
+
+let db=null;
+try{if(window.supabase&&typeof window.supabase.createClient==='function'){db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);}}catch(initError){console.error('Supabase initialization failed:',initError);}
+
+const accountModal=document.getElementById('accountModal');
+const accountStatus=document.getElementById('accountStatus');
+const accountLoggedIn=document.getElementById('accountLoggedIn');
+let currentCustomer=null;
+function accountMessage(t,isError=false){accountStatus.textContent=t;accountStatus.style.color=isError?'#b42318':'#176044';}
+function showSignup(){document.getElementById('signupForm').hidden=false;document.getElementById('customerLoginForm').hidden=true;document.getElementById('signupTab').classList.add('active');document.getElementById('loginTab').classList.remove('active');accountMessage('');}
+function showCustomerLogin(){document.getElementById('signupForm').hidden=true;document.getElementById('customerLoginForm').hidden=false;document.getElementById('loginTab').classList.add('active');document.getElementById('signupTab').classList.remove('active');accountMessage('');}
+function openCustomerAccount(){accountModal.classList.add('open');if(currentCustomer){accountLoggedIn.hidden=false;document.getElementById('signupForm').hidden=true;document.getElementById('customerLoginForm').hidden=true;document.getElementById('accountTabs').hidden=true;}else{accountLoggedIn.hidden=true;document.getElementById('accountTabs').hidden=false;showSignup();}}
+function renderCustomer(user){
+ currentCustomer=user||null;
+ const logged=!!user;
+ accountLoggedIn.hidden=!logged;
+ document.getElementById('accountTabs').hidden=logged;
+ document.getElementById('signupForm').hidden=logged;
+ document.getElementById('customerLoginForm').hidden=logged;
+ const label=user?.user_metadata?.full_name||user?.email||'Customer';
+ document.getElementById('accountWelcome').textContent=logged?'Welcome, '+label+'! You are signed in.':'';
+ const signLink=document.getElementById('accountOpenLink');if(signLink)signLink.textContent=logged?'👤 My Account':'👤 Sign Up / Login';
+ const quick=document.getElementById('accountQuickButton');if(quick)quick.textContent=logged?'👤 MY CUSTOMER ACCOUNT':'👤 CUSTOMER SIGN UP / LOGIN';
+ if(logged){
+   const meta=user.user_metadata||{};
+   const name=document.getElementById('customerName'),phone=document.getElementById('customerPhone');
+   if(name&&!name.value)name.value=meta.full_name||'';
+   if(phone&&!phone.value)phone.value=meta.mobile_number||'';
+ }
+}
+async function refreshCustomerSession(){
+ if(!db){accountMessage('Login service abhi load nahi hui. Internet check karke page refresh karein.',true);return;}
+ const {data,error}=await db.auth.getSession();
+ if(!error)renderCustomer(data.session?.user||null);
+}
+['accountOpenLink','accountQuickButton'].forEach(id=>{const link=document.getElementById(id);if(link)link.addEventListener('click',e=>{e.preventDefault();openCustomerAccount();});});
+function openAccountForDirectLink(){if(window.location.hash==='#account')openCustomerAccount();}
+window.addEventListener('hashchange',openAccountForDirectLink);
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',openAccountForDirectLink,{once:true});}else{openAccountForDirectLink();}
+document.getElementById('accountClose').addEventListener('click',()=>accountModal.classList.remove('open'));
+accountModal.addEventListener('click',e=>{if(e.target===accountModal)accountModal.classList.remove('open');});
+document.getElementById('signupTab').addEventListener('click',showSignup);
+document.getElementById('loginTab').addEventListener('click',showCustomerLogin);
+if(db)db.auth.onAuthStateChange((_event,session)=>{renderCustomer(session?.user||null);});
+refreshCustomerSession();
+
+// In the installed Android app, open the customer account screen on launch.
+// The regular website continues to open on its normal home page.
+if (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()) {
+  window.setTimeout(function () {
+    openCustomerAccount();
+  }, 350);
+}
+document.getElementById('customerLogout').addEventListener('click',async()=>{
+ if(!db){accountMessage('Login service load nahi hui. Page refresh karein.',true);return;}
+ const {error}=await db.auth.signOut();
+ if(error){accountMessage('Logout failed: '+error.message,true);return;}
+ renderCustomer(null);accountLoggedIn.hidden=true;document.getElementById('accountTabs').hidden=false;showSignup();accountMessage('You have been logged out successfully.');
+});
+function indianPhone(value){const digits=String(value||'').replace(/\D/g,'');return /^[0-9]{10}$/.test(digits)?'+91'+digits:null;}
+document.getElementById('accountSubmit').addEventListener('click',async()=>{
+ if(!db){accountMessage('Login service load nahi hui. Internet check karke page refresh karein.',true);return;}
+ const form=document.getElementById('signupForm');
+ if(!form.reportValidity())return;
+ const name=document.getElementById('signupName').value.trim();
+ const email=document.getElementById('signupEmail').value.trim().toLowerCase();
+ const phone=indianPhone(document.getElementById('signupPhone').value);
+ const password=document.getElementById('signupPassword').value;
+ const confirmPassword=document.getElementById('signupConfirmPassword').value;
+ if(!email){accountMessage('Please enter a valid email address.',true);return;}
+ if(!phone){accountMessage('Please enter a valid 10-digit Indian mobile number.',true);return;}
+ if(password.length<8){accountMessage('Password must be at least 8 characters.',true);return;}
+ if(password!==confirmPassword){accountMessage('Passwords do not match. Please check again.',true);return;}
+ const button=document.getElementById('accountSubmit');
+ button.disabled=true;accountMessage('Creating your customer account…');
+ try{
+  const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo:'https://workfromindia99-max.github.io/LOVE-BITE-CLOUD-KITCHEN/',data:{full_name:name,mobile_number:phone,account_type:'customer'}}});
+  if(error)throw error;
+  if(data.session&&data.user){
+   renderCustomer(data.user);
+   accountMessage('Your customer account has been created successfully. Welcome!');
+  }else{
+   accountMessage('Verification email sent to '+email+'. Please open your inbox, tap the verification link, then return here and log in with your email and password.');
+  }
+ }catch(err){
+  const message=err.message||'Please try again.';
+  accountMessage(message.toLowerCase().includes('already registered')?'This email already has an account. Please open Login and use your email and password.': 'Account could not be created: '+message,true);
+ }finally{button.disabled=false;}
+});
+document.getElementById('customerLoginSubmit').addEventListener('click',async()=>{
+ if(!db){accountMessage('Login service load nahi hui. Internet check karke page refresh karein.',true);return;}
+ const form=document.getElementById('customerLoginForm');
+ if(!form.reportValidity())return;
+ const email=document.getElementById('customerEmailLogin').value.trim().toLowerCase();
+ const password=document.getElementById('customerPasswordLogin').value;
+ if(!email){accountMessage('Please enter your registered email address.',true);return;}
+ const button=document.getElementById('customerLoginSubmit');
+ button.disabled=true;accountMessage('Signing in…');
+ try{
+  const {data,error}=await db.auth.signInWithPassword({email,password});
+  if(error)throw error;
+  renderCustomer(data.user);
+  accountMessage('Login successful. Welcome back!');
+ }catch(err){
+  accountMessage('Login failed: '+(err.message||'Please check your mobile number and password.'),true);
+ }finally{button.disabled=false;}
+});
+if(db)db.from('love_bite_site_settings').select('*').eq('id',1).maybeSingle().then(({data})=>{if(data)applySettings(data);}).catch(err=>console.warn('Settings could not load:',err));
+document.getElementById('orderForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!db){document.getElementById('orderStatus').textContent='Order/Login service load nahi hui. Internet check karke page refresh karein.';return;}
+ const {data:sessionData}=await db.auth.getSession();
+ if(!sessionData.session?.user){document.getElementById('orderStatus').textContent='Please Sign Up or Login before placing an order.';openCustomerAccount();showSignup();return;}
+ currentCustomer=sessionData.session.user;
+ const btn=document.getElementById('submitBtn'),status=document.getElementById('orderStatus');
+ const name=document.getElementById('customerName').value.trim(),phone=document.getElementById('customerPhone').value.trim(),address=document.getElementById('address').value.trim(),food=item.value,qty=Number(quantity.value),price=prices[food],instructions=document.getElementById('instructions').value.trim();
+ if(!/^[0-9]{10}$/.test(phone)||!Number.isInteger(qty)||qty<1||qty>50){alert('Please enter a valid 10 digit mobile number and quantity.');return}
+ const message='❤️ *HERITAGE ELITE THALI* ❤️\n\n' +
+   '*ORDER DETAILS*\n' +
+   '━━━━━━━━━━━━━━━━━━\n' +
+   '👤 Customer Name: '+name+'\n' +
+   '📱 Mobile Number: '+phone+'\n' +
+   '🍽️ Food: '+food+'\n' +
+   '🔢 Quantity: '+qty+'\n' +
+   '💰 Price: ₹'+price+' each\n' +
+   '🧾 *Total Amount: ₹'+(price*qty)+'*\n\n' +
+   '📍 *DELIVERY ADDRESS*\n'+address+'\n\n' +
+   '📝 Special Instructions: '+(instructions||'None')+'\n' +
+   '━━━━━━━━━━━━━━━━━━\n' +
+   '💳 *ONLINE PAYMENT (UPI QR)*\n' +
+   'UPI ID: 7814735783@ptyes\n' +
+   'Please scan the UPI QR shown on the app and pay *₹'+(price*qty)+'*.\n' +
+   '📸 I will share the payment screenshot / UPI transaction ID in this WhatsApp chat.\n' +
+   '⏳ Payment status: *Pending verification*\n\n' +
+   '🙏 Please confirm my order and verify the payment.';
+ const wa='https://wa.me/919878544669?text='+encodeURIComponent(message);
+ // Open the pre-filled WhatsApp chat immediately from the customer's tap.
+ const waTab=window.open(wa,'_blank');
+ btn.disabled=true;btn.textContent='SAVING ORDER…';status.textContent='WhatsApp chat opened. Please tap SEND there; saving your order…';
+ const payload={customer_name:name,mobile_number:phone,delivery_address:address,item_name:food,quantity:qty,unit_price:price,total_amount:price*qty,special_instructions:instructions,order_status:'New'};
+ try{
+   const savePromise=db.from('love_bite_orders').insert(payload);
+   const timeoutPromise=new Promise(resolve=>setTimeout(()=>resolve({error:{message:'Database request timed out. Please check the admin orders list.'}}),10000));
+   const {error}=await Promise.race([savePromise,timeoutPromise]);
+   if(error){status.textContent='WhatsApp is opening. Order save issue: '+error.message;}
+   else{status.textContent='Order saved successfully. Please send the WhatsApp message to confirm.';}
+ }catch(err){status.textContent='WhatsApp is opening. Order save issue: '+(err?.message||'Please check the admin orders list.');}
+ finally{
+   btn.disabled=false;btn.textContent='PLACE ORDER ❤️';
+   // If the browser blocked the new tab, open WhatsApp in this tab as a fallback.
+   if(!waTab){window.location.href=wa;}
+ }
+});
+updateTotal();
+
+</script>
+<button id="pwaInstallButton" type="button" aria-label="Install Heritage Elite Thali app">📲 INSTALL APP</button>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function (err) { console.log('App offline setup:', err); });
+  });
+}
+(function () {
+  var installEvent = null;
+  var installButton = document.getElementById('pwaInstallButton');
+  window.addEventListener('beforeinstallprompt', function (event) {
+    event.preventDefault();
+    installEvent = event;
+    installButton.classList.add('show');
+  });
+  installButton.addEventListener('click', async function () {
+    if (!installEvent) return;
+    installEvent.prompt();
+    await installEvent.userChoice;
+    installEvent = null;
+    installButton.classList.remove('show');
+  });
+  window.addEventListener('appinstalled', function () {
+    installButton.classList.remove('show');
+    installEvent = null;
+  });
+})();
+</script>
+</body></html>
