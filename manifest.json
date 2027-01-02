@@ -1,0 +1,38 @@
+{
+  "name": "HERITAGE ELITE THALI",
+  "short_name": "HERITAGE ELITE THALI",
+  "description": "HERITAGE ELITE THALI Cloud Kitchen — Royal Taste • Premium Food.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071b3d",
+  "theme_color": "#071b3d",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "https://fjkwcruwogyhtesnteah.supabase.co/storage/v1/object/public/website-photos/logo/1798179022103-1002128198.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://fjkwcruwogyhtesnteah.supabase.co/storage/v1/object/public/website-photos/logo/1798179022103-1002128198.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Customer Sign Up / Login",
+      "short_name": "My Account",
+      "url": "./#account"
+    },
+    {
+      "name": "Place an Order",
+      "short_name": "Order Food",
+      "url": "./#order"
+    }
+  ]
+}
