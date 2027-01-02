@@ -795,6 +795,61 @@ header img.brand-crest{
  header img.brand-crest{width:clamp(150px,42vw,180px)!important;height:clamp(150px,42vw,180px)!important}
 }
 
+
+
+/* USER REQUEST: replace every remaining red/rust section and card with royal blue */
+:root{
+ --red:#173f73!important;--red2:#285f91!important;
+ --green:#173f73!important;--green2:#285f91!important;
+ --gold:#d6b56e!important;--ink:#152b45!important;
+}
+/* Top brand/profile panel */
+header .brand,header .brand:before,header .brand:after{
+ background:linear-gradient(135deg,#071b35 0%,#102d55 55%,#1b4b7c 100%)!important;
+ border-color:#d6b56e!important;
+}
+header .brand-main,header .brand-cloud,header .brand-copy small{
+ color:#fff0c5!important;-webkit-text-fill-color:#fff0c5!important;
+}
+header .brand-copy small{background:#173f73!important;border:1px solid #d6b56e!important}
+/* All lower content panels / columns: royal blue instead of rust, red or maroon */
+#todayMenu,#meals,#tiffin,#order,#contact,#location,#reviews{
+ background:linear-gradient(135deg,#e8edf5 0%,#dce6f2 55%,#f4eddd 100%)!important;
+}
+.card,.order-area,.review-box,#contact>div,.quick-rating-inline,.menu-category-box,
+#todayMenu .card,#meals .card,#tiffin .card{
+ background:linear-gradient(145deg,#102d55 0%,#173f73 58%,#0b2445 100%)!important;
+ border:1px solid #d6b56e!important;
+ color:#fff4d7!important;
+}
+.card h3,.card p,.card li,.card label,.order-area label,.review-box p,
+#contact>div label,.quick-rating-inline span,.menu-category-box h2{
+ color:#fff0c5!important;
+}
+.thali-card,#todayMenu .thali-card{
+ background:linear-gradient(145deg,#071b35 0%,#102d55 58%,#1b4b7c 100%)!important;
+ border:2px solid #e0c27a!important;
+ color:#fff4d7!important;
+}
+.thali-card h3,.thali-card p{color:#fff0c5!important}
+.daily-menu-text,#menuBreakfast,#menuLunch,#menuDinner{
+ background:linear-gradient(135deg,#173f73,#102d55)!important;
+ border-color:#d6b56e!important;color:#fff0c5!important;
+}
+.price,.total{background:linear-gradient(135deg,#d6b56e,#a9823e)!important;color:#102d55!important;border-color:#f4dfa4!important}
+.btn,.quick-order-strip .btn,.quick-order-strip a{
+ background:linear-gradient(135deg,#1b4b7c,#071b35)!important;
+ color:#fff4d7!important;border:1px solid #d6b56e!important;
+}
+.hero{background:linear-gradient(125deg,#071b35 0%,#102d55 52%,#1b4b7c 100%)!important;border-bottom:4px solid #d6b56e!important}
+.hero h1,.hero p{color:#fff4d7!important}
+footer{background:linear-gradient(120deg,#071b35,#102d55 55%,#071b35)!important;border-top:4px solid #d6b56e!important}
+@media(max-width:700px){
+ header .brand{background:linear-gradient(135deg,#071b35,#102d55 58%,#1b4b7c)!important}
+ #todayMenu,#meals,#tiffin,#order,#contact,#location,#reviews{background:linear-gradient(145deg,#e8edf5,#dce6f2 60%,#f4eddd)!important}
+ .card,.order-area,.review-box,#contact>div,.quick-rating-inline,.menu-category-box{background:linear-gradient(145deg,#102d55,#173f73 58%,#0b2445)!important}
+}
+
 </style>
 <style>
 #pwaInstallButton{display:none;position:fixed;z-index:9998;left:50%;bottom:18px;transform:translateX(-50%);border:2px solid #f1d58d;border-radius:999px;padding:14px 22px;background:linear-gradient(135deg,#174b3c,#0d392e);color:#fff;font-size:15px;font-weight:900;box-shadow:0 8px 24px #0004;cursor:pointer;white-space:nowrap}#pwaInstallButton.show{display:block}
