@@ -1143,8 +1143,8 @@ header .brand-emblem{color:#e6c477!important}
  </div>
 </div>
 <div style="width:min(94%,760px);margin:12px auto 16px;text-align:center">
- <a href="#onlinePaymentBox" style="display:block;padding:14px 16px;border:2px solid #d8b66c;border-radius:15px;background:linear-gradient(135deg,#15533d,#0b3027);color:#fff!important;text-decoration:none;font-weight:900;font-size:clamp(14px,3.5vw,18px);letter-spacing:.2px;box-shadow:0 6px 16px #173d3030">💳 PAY ONLINE &amp; VIEW UPI QR CODE</a>
- <p style="margin:7px 4px 0;color:#8b2b20;font-size:13px;font-weight:800;line-height:1.5">कृपया ऑर्डर की पुष्टि से पहले पूरा भुगतान करें। भुगतान प्राप्त और सत्यापित होने के बाद ही आपका ऑर्डर स्वीकार किया जाएगा।</p>
+ <a href="#onlinePaymentBox" style="display:block;padding:8px 11px;border:1px solid #d8b66c;border-radius:11px;background:linear-gradient(135deg,#15533d,#0b3027);color:#fff!important;text-decoration:none;font-weight:900;font-size:12px;letter-spacing:.1px;box-shadow:0 4px 10px #173d3030">💳 PAY ONLINE &amp; VIEW UPI QR CODE</a>
+ <p style="margin:4px 4px 0;color:#8b2b20;font-size:10px;font-weight:700;line-height:1.3">कृपया ऑर्डर की पुष्टि से पहले पूरा भुगतान करें। भुगतान प्राप्त और सत्यापित होने के बाद ही आपका ऑर्डर स्वीकार किया जाएगा।</p>
 </div>
 <div class="royal-ticker" aria-label="Heritage Elite Thali food services">
   <div class="royal-ticker-track">
@@ -1175,19 +1175,26 @@ header .brand-emblem{color:#e6c477!important}
 <label for="address">Delivery Address *</label><textarea id="address" required placeholder="House number, sector, area, Zirakpur"></textarea>
 <label for="instructions">Additional Instructions</label><textarea id="instructions" placeholder="Any special request?"></textarea>
 <div class="total">Total Amount: ₹<span id="total">99</span></div>
-<div id="onlinePaymentBox" style="margin:18px 0 12px;padding:18px;border:2px solid #d8b66c;border-radius:16px;background:linear-gradient(135deg,#fffaf0,#f3f8ff);text-align:center">
- <h3 style="margin:0 0 6px;color:#174b39">💳 Online Payment · UPI QR</h3>
- <p style="margin:4px 0 12px;color:#554b3c">Order amount: <strong>₹<span id="qrPayAmount">99</span></strong></p>
- <img id="paymentQrImage" src="https://api.qrserver.com/v1/create-qr-code/?size=320x320&margin=12&data=upi%3A%2F%2Fpay%3Fpa%3D7814735783%40ptyes%26pn%3DANIL%2520KUMAR%2520SO%2520SH%2520LAL%2520CHAND" alt="Heritage Elite Thali UPI payment QR code" style="display:block;width:min(100%,280px);height:auto;margin:0 auto 10px;background:#fff;border:8px solid white;border-radius:12px;box-shadow:0 3px 14px #0002">
- <p style="margin:8px 0;font-weight:700;color:#174b39">UPI ID: 7814735783@ptyes</p>
- <a id="upiPayButton" href="upi://pay?pa=7814735783%40ptyes&amp;pn=ANIL%20KUMAR%20SO%20SH%20LAL%20CHAND&amp;am=99&amp;cu=INR" style="display:inline-block;margin:8px auto;padding:11px 18px;border-radius:10px;background:#168a45;color:#fff;text-decoration:none;font-weight:800">OPEN UPI APP TO PAY</a>
- <p style="margin:6px 0;font-size:13px;color:#62594f">QR scan karke upar dikhayi gayi exact amount pay karein. Payment ke baad transaction screenshot WhatsApp par bhejein.</p>
- <label for="paymentTxnId" style="display:block;margin:12px 0 5px;font-weight:700;color:#174b39">UPI Transaction ID / UTR (optional)</label>
- <input id="paymentTxnId" type="text" maxlength="40" placeholder="Enter UPI reference number" style="width:100%;box-sizing:border-box;padding:11px;border:1px solid #c9bda8;border-radius:9px">
- <button type="button" onclick="sendPaymentConfirmation()" style="display:block;width:100%;margin:12px auto 4px;padding:13px 14px;border:0;border-radius:11px;background:#168a45;color:#fff;font-weight:900;font-size:15px">✅ PAYMENT DONE? SEND CONFIRMATION ON WHATSAPP</button>
- <p style="margin:6px 0;font-size:12px;color:#62594f">Button dabane ke baad WhatsApp mein message SEND karein aur payment screenshot attach karein.</p>
- <p style="margin:8px 0 0;font-size:12px;color:#8b2b20">Payment verification ke baad hi order Paid mark hoga.</p>
+<div id="onlinePaymentBox" style="margin:12px auto;padding:10px;border:1px solid #d8b66c;border-radius:13px;background:linear-gradient(135deg,#fffaf0,#f3f8ff);text-align:center;max-width:520px">
+ <h3 style="margin:0 0 5px;color:#174b39;font-size:16px">💳 Online Payment · UPI QR</h3>
+ <div style="display:flex;align-items:center;justify-content:center;gap:12px;text-align:left">
+  <img id="paymentQrImage" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&data=upi%3A%2F%2Fpay%3Fpa%3D7814735783%40ptyes%26pn%3DANIL%2520KUMAR%2520SO%2520SH%2520LAL%2520CHAND" alt="Heritage Elite Thali UPI payment QR code" style="display:block;flex:0 0 128px;width:128px;height:128px;object-fit:contain;margin:0;background:#fff;border:4px solid white;border-radius:9px;box-shadow:0 2px 8px #0002">
+  <div style="min-width:0;flex:1">
+   <p style="margin:2px 0 6px;color:#554b3c;font-size:12px;line-height:1.3">Order amount: <strong>₹<span id="qrPayAmount">99</span></strong></p>
+   <p style="margin:3px 0;font-size:11px;font-weight:700;color:#174b39;overflow-wrap:anywhere">UPI ID: 7814735783@ptyes</p>
+   <a id="upiPayButton" href="upi://pay?pa=7814735783%40ptyes&amp;pn=ANIL%20KUMAR%20SO%20SH%20LAL%20CHAND&amp;am=99&amp;cu=INR" style="display:inline-block;margin:5px 0;padding:7px 9px;border-radius:8px;background:#168a45;color:#fff;text-decoration:none;font-size:11px;font-weight:800">OPEN UPI APP TO PAY</a>
+   <p style="margin:4px 0;font-size:10px;line-height:1.3;color:#62594f">QR scan karke exact amount pay karein. Screenshot WhatsApp par bhejein.</p>
+  </div>
+ </div>
+ <label for="paymentTxnId" style="display:block;margin:8px 0 3px;font-size:11px;font-weight:700;color:#174b39">UPI Transaction ID / UTR (optional)</label>
+ <input id="paymentTxnId" type="text" maxlength="40" placeholder="Enter UPI reference number" style="width:100%;box-sizing:border-box;padding:7px;border:1px solid #c9bda8;border-radius:8px;font-size:12px">
+ <button type="button" onclick="sendPaymentConfirmation()" style="display:block;width:100%;margin:7px auto 3px;padding:9px 10px;border:0;border-radius:9px;background:#168a45;color:#fff;font-weight:900;font-size:12px">✅ PAYMENT DONE? SEND CONFIRMATION ON WHATSAPP</button>
+ <p style="margin:4px 0;font-size:10px;line-height:1.3;color:#62594f">WhatsApp mein message SEND karein aur payment screenshot attach karein.</p>
+ <p style="margin:4px 0 0;font-size:10px;color:#8b2b20">Payment verify hone ke baad hi order Paid mark hoga.</p>
 </div>
+<style>
+@media(max-width:420px){#onlinePaymentBox>div{gap:8px!important}#paymentQrImage{flex-basis:108px!important;width:108px!important;height:108px!important}#onlinePaymentBox h3{font-size:14px!important}}
+</style>
 <button class="btn submit" id="submitBtn" type="submit">PLACE ORDER ❤️</button><p class="status" id="orderStatus" aria-live="polite">Order details are securely submitted to HERITAGE ELITE THALI.</p></form></div></section>
 
 <section id="contact" class="light"><h2>Contact HERITAGE ELITE THALI</h2><p>Zirakpur, Punjab · Delivery radius 5 KM</p><p>WhatsApp: +91 98785 44669</p><div style="max-width:560px;margin:18px auto;text-align:left;background:#fff;padding:18px;border:1px solid #e8e1d6;border-radius:18px;box-shadow:var(--shadow)"><label for="contactMessage">Apna message ya problem yahan likhen:</label><textarea id="contactMessage" rows="4" placeholder="Namaste, mujhe aapse yah poochhna hai..."></textarea><button class="btn" type="button" onclick="sendContactWhatsApp()">Send Message on WhatsApp</button></div></section>
